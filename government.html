@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fenix Law · госсектору</title>
+<meta name="claude:search" content="Страница Fenix Law для государственных органов, партий и отраслевых ассоциаций: разработка и продвижение законодательных инициатив от идеи до подписания. Темная страница с мятным акцентом, интерактивной шкалой этапов нормотворчества, перечнем работ и опытом руководителя направления.">
+<meta name="description" content="Законодательный трек под ключ: анализ регулирования, концепция, законопроект, обоснование, сопровождение согласований и рассмотрения. 5 инициатив доведены до принятия.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="gov">
+
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/logo.webp" alt="">Fenix Law <small>ГОССЕКТОРУ</small></a>
+<nav class="links" aria-label="Разделы">
+<a href="#track">Этапы</a>
+<a href="#what">Что делаем</a>
+<a href="#exp">Опыт</a>
+<a href="index.html">Главная</a>
+</nav>
+<a class="btn" href="https://t.me/fenixlaw">Обсудить инициативу</a>
+<button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+</div>
+</header>
+
+<style>
+.ghero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.ghero canvas{position:absolute;inset:0;width:100%;height:100%}
+.gstat .num{font-size:56px}
+.track-bar{height:2px;background:var(--line2);border-radius:2px;margin-top:44px}
+.track-bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .8s cubic-bezier(.2,.7,.2,1)}
+.stages{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.stage{position:relative;text-align:left;background:none;border:0;padding:24px 14px 20px 0;color:var(--faint);transition:color .3s;min-height:44px}
+.stage::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;border:1px solid var(--acc);background:var(--bg);transition:background .3s}
+.stage.done,.stage[aria-selected=true]{color:var(--ink)}
+.stage.done::before,.stage[aria-selected=true]::before{background:var(--acc)}
+.stage[aria-selected=true]::before{box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 22%,transparent)}
+.stage em{display:block;font:500 11px 'JetBrains Mono',monospace;font-style:normal;opacity:.7}
+.stage b{display:block;margin-top:6px;font-weight:400;font-size:19px}
+.stage[aria-selected=true] b{color:#fff}
+#st-panel.swap{animation:sw .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes sw{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.stages{grid-template-columns:repeat(3,minmax(0,1fr))}.track-bar{display:none}.stage::before{top:8px}.stage{padding-top:30px}}
+</style>
+<section class="ghero">
+<canvas class="dotfield" aria-hidden="true"></canvas>
+<div class="wrap" style="position:relative;padding-top:48px;padding-bottom:80px;pointer-events:none">
+<nav class="tabs" aria-label="Кто вы" style="margin-bottom:40px"><a class="tab" href="index.html">Я основатель или IT-компания</a><a class="tab" href="investors.html">Я инвестор</a><span class="tab on" aria-current="page">Я госорган или ассоциация</span></nav>
+<div class="lab acc">Законодательный трек под ключ</div>
+<h1 style="margin-top:22px;max-width:1060px;font-size:clamp(40px,5.6vw,80px)">Доводим законодательные инициативы <span class="it">от идеи до подписания</span></h1>
+<div class="row" style="margin-top:34px;align-items:flex-end;justify-content:space-between;gap:40px">
+<p class="lead" style="flex:1 1 520px;margin:0">Анализируем регулирование, готовим концепцию, текст законопроекта и обоснование, сопровождаем согласования и рассмотрение. Руководитель направления много лет работал в министерствах и знает, как проект проходит каждый этап.</p>
+<div style="display:flex;gap:44px" data-watch><div class="gstat"><span class="num" data-count="5">5</span><p class="small" style="margin:8px 0 0">инициатив доведены<br>до принятия</p></div><div class="gstat"><span class="num" data-count="7">7</span><p class="small" style="margin:8px 0 0">лет на руководящих<br>позициях в госсекторе</p></div></div>
+</div>
+<div class="btns" style="margin-top:36px;pointer-events:auto"><a class="btn" href="https://t.me/fenixlaw">Обсудить инициативу</a><a class="btn ghost" href="#track">Этапы работы</a></div>
+</div>
+</section>
+
+<section class="band" id="track">
+<div class="wrap">
+<div class="rv"><div class="lab">Этапы нормотворческого процесса</div><h2 style="margin-top:20px">Сопровождаем <span class="it">на каждом этапе</span></h2></div>
+<div class="rv">
+<div class="track-bar"><i id="track-fill"></i></div>
+<div class="stages" role="tablist">
+<button class="stage" role="tab"><em>01</em><b>Идея</b></button>
+<button class="stage" role="tab"><em>02</em><b>Анализ и концепция</b></button>
+<button class="stage" role="tab"><em>03</em><b>Законопроект</b></button>
+<button class="stage" role="tab"><em>04</em><b>Согласования</b></button>
+<button class="stage" role="tab"><em>05</em><b>Курултай</b></button>
+<button class="stage" role="tab"><em>06</em><b>Подписание</b></button>
+</div>
+<div id="st-panel" class="card" style="margin-top:24px;padding:0;display:flex;flex-wrap:wrap;border-color:color-mix(in srgb,var(--acc) 35%,transparent)">
+<div style="flex:1.3 1 440px;padding:34px"><div class="lab acc" style="font-size:11px">Этап <span id="st-n">01</span> · что делаем</div><p id="st-what" style="margin:14px 0 0;font-size:21px;line-height:1.45;color:#fff"></p></div>
+<div style="flex:1 1 300px;padding:34px;border-left:1px solid var(--line)"><div class="lab" style="font-size:11px">Результат этапа</div><p id="st-out" style="margin:14px 0 0;font-size:17px"></p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="what">
+<div class="wrap row">
+<div style="flex:1 1 360px" class="rv">
+<h2>Для кого <span class="it">работаем</span></h2>
+<div style="margin-top:30px">
+<div style="padding:18px 0;border-top:1px solid var(--line);font-size:19px;color:#fff">Государственные органы</div>
+<div style="padding:18px 0;border-top:1px solid var(--line);font-size:19px;color:#fff">Политические партии</div>
+<div style="padding:18px 0;border-top:1px solid var(--line);font-size:19px;color:#fff">Отраслевые ассоциации</div>
+<div style="padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:19px;color:#fff">Национальные компании и институты развития</div>
+</div>
+</div>
+<div style="flex:1.5 1 560px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))" class="grid">
+<div class="card spot hov rv" style="padding:26px"><div class="mono small" style="color:var(--acc)">Анализ</div><h3 style="margin-top:10px;font-size:19px">Анализ регулирования</h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">Действующие нормы, практика применения и зарубежный опыт.</p></div>
+<div class="card spot hov rv" style="padding:26px"><div class="mono small" style="color:var(--acc)">Проект</div><h3 style="margin-top:10px;font-size:19px">Концепция и законопроект</h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">Концепция, текст изменений и дополнений, пояснительная записка.</p></div>
+<div class="card spot hov rv" style="padding:26px"><div class="mono small" style="color:var(--acc)">Обоснование</div><h3 style="margin-top:10px;font-size:19px">Сравнительные таблицы</h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">Действующая и предлагаемая редакции с обоснованием каждой нормы.</p></div>
+<div class="card spot hov rv" style="padding:26px"><div class="mono small" style="color:var(--acc)">Согласования</div><h3 style="margin-top:10px;font-size:19px">Сопровождение согласований</h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">Ответы на замечания государственных органов, доработка, участие в обсуждениях.</p></div>
+<div class="card spot hov rv" style="padding:26px"><div class="mono small" style="color:var(--acc)">Экспертиза</div><h3 style="margin-top:10px;font-size:19px">Экспертные заключения</h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">Правовая оценка проектов нормативных правовых актов.</p></div>
+<div class="card spot hov rv" style="padding:26px"><div class="mono small" style="color:var(--acc)">Инновации</div><h3 style="margin-top:10px;font-size:19px">Регулирование новых технологий</h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">Экспериментальные правовые режимы и нормы для цифровой экономики.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="exp" style="padding-bottom:0">
+<div class="wrap row" style="align-items:flex-end">
+<div style="flex:0 1 400px" class="rv"><img src="assets/img/nariman.webp" alt="Нариман Исанов" style="width:100%;height:auto;max-height:480px;object-fit:contain;object-position:bottom"></div>
+<div style="flex:1 1 560px;padding-bottom:96px" class="rv">
+<div class="lab">Руководитель направления</div>
+<h2 style="margin-top:18px">Нариман Исанов</h2>
+<p class="sub">Семь лет на руководящих позициях в Министерстве цифрового развития, Министерстве юстиции, QazInnovations, на проектах ОБСЕ и Всемирного банка. Эксперт Astana Hub по нормотворчеству, член Палаты юридических консультантов.</p>
+<div class="card" style="margin-top:28px;background:rgba(159,216,196,.06);border-color:rgba(159,216,196,.25)">
+<div class="lab acc" style="font-size:11px">Пример из практики</div>
+<p style="margin:10px 0 0;font-size:17px">Курировал разработку норм о регуляторной песочнице в Министерстве цифрового развития. Сегодня это экспериментальный режим для апробирования инновационных проектов, статья 241-10 Предпринимательского кодекса.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt dots">
+<div class="wrap row" style="align-items:center;justify-content:space-between;gap:32px">
+<div style="flex:1 1 600px" class="rv"><h2>Расскажите об инициативе. <span class="it">Оценим объем и сроки</span></h2><p class="small" style="margin:18px 0 0">Стоимость определяется индивидуально после оценки инициативы. Работаем конфиденциально.</p></div>
+<div class="btns rv"><a class="btn" href="https://t.me/fenixlaw">Написать в Telegram</a><a class="btn ghost" href="https://wa.me/77005591377">+7 700 559 1377</a></div>
+</div>
+</section>
+
+<footer class="foot">
+<div class="wrap">
+<div class="cols">
+<div><a class="brand" href="index.html" style="padding:0"><img src="assets/img/logo.webp" alt="">Fenix Law</a><p style="margin:14px 0 0;font-size:14px">Юридическая архитектура для технологических компаний</p></div>
+<div><h4>Направления</h4><a href="index.html">Основателям и IT-компаниям</a><a href="investors.html">Инвесторам</a><a href="government.html">Госсектору</a></div>
+<div><h4>Контакты</h4><a href="https://wa.me/77005591377">+7 700 559 1377</a><a href="https://t.me/fenixlaw">Telegram @fenixlaw</a><span style="display:block;padding:3px 0;color:var(--mute)">fenixlaw@bk.ru</span></div>
+<div><h4>Город</h4><span style="color:var(--mute)">Астана, Казахстан</span></div>
+</div>
+<div class="bottom"><span>© 2026 Fenix Law</span><span>Законодательный трек под ключ</span></div>
+</div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

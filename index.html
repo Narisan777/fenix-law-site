@@ -1,732 +1,511 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n-title="page_title">Fenix Law — Юридическая архитектура для технологических компаний и стартапов</title>
-    <meta name="description" data-i18n-meta-desc="page_desc" content="Fenix Law — бутиковая юридическая практика. Юридический аудит, структурирование, МФЦА и Astana Hub для технологических компаний; стратегические сессии для стартапов.">
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Google Fonts: загружается асинхронно после рендера (см. скрипт в конце body) -->
-    <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "x26kcv1yp4");
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fenix Law · юристы для технологического бизнеса</title>
+<meta name="claude:search" content="Сайт юридической практики Fenix Law для технологических компаний, инвесторов и госсектора. Темная страница с фениксом из точек, переключателем аудитории, интерактивным чек-листом рисков, демо отчета Fenix SLS, кейсами, отзывами и клиентами. Похоже на лендинг юридической фирмы или LegalTech-сервиса.">
+<meta name="description" content="Fenix Law: юридическая архитектура для технологических компаний. Доли основателей, права на код, документы продукта, инвестиционные сделки, МФЦА, ОАЭ, Delaware. Диагностика Fenix SLS за 19 990 ₸.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-    <!-- ==================== HEADER ==================== -->
-    <header class="header" id="header">
-        <div class="container header__inner">
-            <a href="#" class="header__logo">
-                <img src="img/logo-light.png" alt="Fenix Law" class="header__logo-img">
-            </a>
-            <nav class="header__nav" id="nav">
-                <a href="#products" class="header__link" data-i18n="nav_services">Услуги</a>
-                <a href="#audit" class="header__link" data-i18n="nav_audit">Юридический аудит</a>
-                <a href="#method" class="header__link" data-i18n="nav_approach">Подход</a>
-                <a href="#trust" class="header__link" data-i18n="nav_about">О практике</a>
-                <a href="#faq" class="header__link" data-i18n="nav_faq">Вопросы</a>
-                <a href="https://t.me/Fenixlaw" class="header__link header__link--cta" target="_blank" rel="noopener" data-i18n="nav_cta">Обсудить проект</a>
-            </nav>
-            <div class="lang-toggle">
-                <button class="lang-btn" data-lang="ru">RU</button>
-                <button class="lang-btn" data-lang="en">EN</button>
-            </div>
-            <button class="header__burger" id="burger" data-i18n-aria="burger_label" aria-label="Меню">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </header>
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/logo.webp" alt="">Fenix Law</a>
+<nav class="links" aria-label="Разделы">
+<a href="#help">Основателям</a>
+<a href="investors.html">Инвесторам</a>
+<a href="government.html">Госсектору</a>
+<a href="#sls">Fenix SLS</a>
+<a href="#cases">Кейсы</a>
+<a href="#founder">Основатель</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contacts">Контакты</a>
+</nav>
+<a class="btn" href="https://t.me/fenixlaw">Связаться</a>
+<button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+</div>
+</header>
 
-    <!-- ==================== HERO ==================== -->
-    <section class="hero" id="hero">
-        <div class="hero__bg-grid"></div>
-        <div class="container hero__inner">
-            <div class="hero__content">
-                <div class="hero__badge fade-in" data-i18n="hero_badge">Бутиковая юридическая практика</div>
-                <h1 class="hero__title fade-in">
-                    <span data-i18n="hero_title_line1">Юридическая архитектура</span><br>
-                    <span class="hero__title-accent" data-i18n="hero_title_accent">для технологических компаний и стартапов</span>
-                </h1>
-                <p class="hero__subtitle fade-in" data-i18n="hero_subtitle">
-                    Помогаю собрать бизнес так, чтобы он мог расти, привлекать инвестиции
-                    и не ломаться на непрочном фундаменте. Не просто документы — а юридическая
-                    конструкция, которая выдерживает рост.
-                </p>
-                <div class="hero__price fade-in">
-                    <span class="hero__price-label" data-i18n="hero_price_label">Юридический аудит</span>
-                    <span class="hero__price-value" data-i18n="hero_price_value">от 300 000 ₸</span>
-                </div>
-                <div class="hero__actions fade-in">
-                    <a href="https://t.me/Fenixlaw" class="btn btn--primary" target="_blank" rel="noopener" data-i18n="hero_btn_primary">Обсудить проект в Телеграм</a>
-                    <a href="#audit" class="btn btn--outline" data-i18n="hero_btn_outline">Узнать про аудит</a>
-                </div>
-            </div>
-        </div>
-        <div class="hero__scroll-hint">
-            <span data-i18n="hero_scroll">Узнать больше</span>
-            <svg width="16" height="24" viewBox="0 0 16 24" fill="none">
-                <path d="M8 0v20m0 0l6-6m-6 6l-6-6" stroke="currentColor" stroke-width="1.5"/>
-            </svg>
-        </div>
-    </section>
+<style>
+#hero{position:relative;overflow:hidden}
+#hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;padding:48px 0 72px;pointer-events:none}
+.hero-in a,.hero-in button{pointer-events:auto}
+.hero-grid{margin-top:44px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.hero-txt{flex:1 1 540px}
+.hero-side{flex:1 1 440px;pointer-events:auto}
+.orbit{position:relative;width:100%;max-width:520px;aspect-ratio:1;margin:0 auto}
+.orb-img{position:absolute;inset:16%;width:68%;height:68%;object-fit:contain;opacity:.9}
+.orb-ring{position:absolute;inset:9%;border:1px dashed rgba(143,176,255,.22);border-radius:50%;animation:spin 60s linear infinite}
+.chipx{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);display:flex;align-items:center;gap:9px;padding:9px 14px;border-radius:999px;background:rgba(10,15,28,.95);border:1px solid var(--line2);font-size:14px;white-space:nowrap;animation:lit 6.6s ease-in-out infinite;animation-delay:var(--d)}
+.chipx i{width:8px;height:8px;border-radius:50%;background:var(--amber);animation:litdot 6.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes lit{0%,8%{border-color:var(--line2);color:var(--ink)}16%,70%{border-color:rgba(159,216,196,.7);color:#fff;box-shadow:0 0 0 5px rgba(159,216,196,.08)}85%,100%{border-color:var(--line2);color:var(--ink);box-shadow:none}}
+@keyframes litdot{0%,8%{background:var(--amber)}16%,70%{background:var(--mint)}85%,100%{background:var(--amber)}}
+@media(max-width:600px){.orbit{aspect-ratio:auto;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding-top:200px}.orb-img{inset:0 auto auto 50%;width:190px;height:190px;transform:translateX(-50%)}.orb-ring{display:none}.chipx{position:static;transform:none;font-size:13px}}
+.stats{border-top:1px solid var(--line);position:relative;background:rgba(7,11,20,.6)}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;padding-top:28px;padding-bottom:28px}
+.stat{display:flex;flex-direction:column;gap:8px;padding-left:16px;border-left:1px solid var(--line2)}@media(max-width:600px){.stats .wrap{grid-template-columns:1fr 1fr;gap:20px 16px}.stat .num{font-size:32px!important}}.stat .num{font-size:38px;white-space:nowrap;font-variant-numeric:tabular-nums}.stat span:last-child{font-size:14px;color:var(--dim);line-height:1.4;max-width:240px}
+</style>
+<section id="hero">
+<canvas class="dotfield" aria-hidden="true"></canvas>
+<div class="hero-in"><div class="wrap">
+<nav class="tabs" aria-label="Кто вы">
+<span class="tab on" aria-current="page">Я основатель или IT-компания</span>
+<a class="tab" href="investors.html">Я инвестор</a>
+<a class="tab" href="government.html">Я госорган или ассоциация</a>
+</nav>
+<div class="hero-grid">
+<div class="hero-txt">
+<div class="lab acc">Юристы для технологического бизнеса</div>
+<h1 style="margin-top:22px">Защищаем продукт, доли и сделки, <span class="it">чтобы компания росла без юридических сюрпризов</span></h1>
+<p class="lead">Оформляем договоренности основателей, права на код, документы продукта и инвестиционные сделки. В Казахстане, МФЦА, ОАЭ и Delaware.</p>
+<div style="margin-top:34px"><div class="btns"><a class="btn" href="#check">Проверить, где риски</a><a class="btn ghost" href="https://t.me/fenixlaw">Обсудить задачу с юристом</a></div><div class="small" style="margin-top:14px;color:var(--faint)">Бесплатный чек-лист из 6 ситуаций ниже, займет 30 секунд</div></div>
+</div>
+<div class="hero-side">
+<div class="orbit" aria-label="Что мы выстраиваем в компании">
+<img src="assets/img/phoenix.webp" alt="" class="orb-img">
+<div class="orb-ring" aria-hidden="true"></div>
+<span class="chipx" style="--x:50%;--y:4%;--d:0s"><i></i>Доли основателей</span>
+<span class="chipx" style="--x:92%;--y:27%;--d:1.1s"><i></i>Права на код и бренд</span>
+<span class="chipx" style="--x:92%;--y:73%;--d:2.2s"><i></i>Договоры с командой</span>
+<span class="chipx" style="--x:50%;--y:96%;--d:3.3s"><i></i>Персональные данные</span>
+<span class="chipx" style="--x:8%;--y:73%;--d:4.4s"><i></i>Документы продукта</span>
+<span class="chipx" style="--x:8%;--y:27%;--d:5.5s"><i></i>Инвестиционные сделки</span>
+</div>
+<p class="small" style="text-align:center;margin:18px 0 0">Что мы выстраиваем в вашей компании</p>
+</div>
+</div>
+</div></div>
+<div class="stats" data-watch>
+<div class="wrap">
+<div class="stat"><span class="num" data-count="11" data-suffix="+">11+</span><span>лет в праве, инновациях и технологиях</span></div>
+<div class="stat"><span class="num" data-count="50" data-suffix="+">50+</span><span>завершенных проектов</span></div>
+<div class="stat"><span class="num" data-count="100" data-suffix="+">100+</span><span>разборов стартапов на программах Astana Hub</span></div>
+<div class="stat"><span class="num" data-count="5">5</span><span>законодательных инициатив доведены до принятия</span></div>
+</div>
+</div>
+</section>
 
-    <!-- ==================== PRODUCTS ==================== -->
-    <section class="products section" id="products">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="products_label">Для технологических компаний</span>
-                <h2 class="section__title" data-i18n="products_title">Чем я могу быть полезен</h2>
-                <p class="section__desc" data-i18n="products_desc">Краткий обзор — детали и точный расчёт обсуждаем в Телеграм</p>
-            </div>
+<style>
+.chk{display:flex;gap:18px;align-items:flex-start;width:100%;text-align:left;padding:20px 22px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.015);transition:border-color .25s,background .25s;min-height:44px}
+.chk:hover{border-color:var(--line2)}
+.chk .box{flex:none;width:24px;height:24px;border-radius:7px;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:#070B14;font-size:14px;font-weight:600;transition:all .2s}
+.chk .q{display:block;margin-top:6px;font-size:14px;color:var(--dim);transition:color .2s}
+.chk[aria-pressed=true]{border-color:rgba(255,201,122,.5);background:rgba(255,201,122,.06)}
+.chk[aria-pressed=true] .box{background:var(--amber);border-color:var(--amber)}
+.chk[aria-pressed=true] .box::after{content:"✓"}
+.chk[aria-pressed=true] .q{color:var(--amber)}
+#gauge-arc{transition:stroke-dasharray .7s cubic-bezier(.2,.7,.2,1),stroke .4s}
+#gauge-needle{transform-origin:100px 100px;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+</style>
+<section class="band alt" id="check">
+<div class="wrap row" id="checklist">
+<div style="flex:1 1 400px" class="rv">
+<div class="lab">Узнаете себя</div>
+<h2 style="margin-top:20px">Насколько ваш бизнес <span class="it">защищен юридически?</span></h2>
+<p class="sub">Отметьте ситуации, которые про вас. Если есть хотя бы одна, стоит проверить компанию до того, как это сделает инвестор, партнер или регулятор.</p>
+<div id="chk-card" class="card" style="margin-top:32px;background:rgba(7,11,20,.6);transition:border-color .4s">
+<div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap">
+<svg viewBox="0 0 200 112" style="width:200px;height:112px;flex:none" aria-hidden="true"><path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="12" stroke-linecap="round"/><path id="gauge-arc" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="var(--mint)" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 251.3"/><g id="gauge-needle"><line x1="100" y1="100" x2="100" y2="34" stroke="#fff" stroke-width="2"/></g><circle cx="100" cy="100" r="6" fill="#fff"/></svg>
+<div><div><span class="num" id="chk-n" style="font-size:52px">0</span> <span class="small">из 6 отмечено</span></div></div>
+</div>
+<p id="chk-msg" style="margin:16px 0 0;color:var(--ink)"></p>
+<a class="btn" href="#sls" style="margin-top:20px">Проверить компанию · 19 990 ₸</a>
+</div>
+</div>
+<div style="flex:1.3 1 520px;display:flex;flex-direction:column;gap:10px" class="rv">
+<button class="chk" aria-pressed="true"><span class="box"></span><span><span style="font-size:18px;color:#fff">Доли с сооснователем обсуждали устно</span><span class="q">Что будет, если один из вас решит уйти?</span></span></button>
+<button class="chk" aria-pressed="false"><span class="box"></span><span><span style="font-size:18px;color:#fff">Продукт делали фрилансеры или сотрудники</span><span class="q">Принадлежат ли компании права на код?</span></span></button>
+<button class="chk" aria-pressed="true"><span class="box"></span><span><span style="font-size:18px;color:#fff">Оферту взяли из интернета</span><span class="q">Совпадает ли она с тем, как работает ваш продукт?</span></span></button>
+<button class="chk" aria-pressed="false"><span class="box"></span><span><span style="font-size:18px;color:#fff">Вы собираете данные пользователей</span><span class="q">Правильно ли оформлены сбор, хранение и передача?</span></span></button>
+<button class="chk" aria-pressed="false"><span class="box"></span><span><span style="font-size:18px;color:#fff">Планируете привлекать инвестиции</span><span class="q">Готова ли компания к проверке инвестором?</span></span></button>
+<button class="chk" aria-pressed="false"><span class="box"></span><span><span style="font-size:18px;color:#fff">Хотите компанию за рубежом</span><span class="q">Как связать ее с бизнесом в Казахстане?</span></span></button>
+</div>
+</div>
+</section>
 
-            <div class="products__group">
-                <div class="products__list">
-                    <div class="products__card products__card--featured fade-in">
-                        <div class="products__card-left">
-                            <div class="products__card-icon">
-                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                    <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <rect x="2" y="2" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.5"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="products__card-title" data-i18n="p_card1_title">Юридический аудит</h3>
-                                <p class="products__card-desc" data-i18n="p_card1_desc">Быстрая проверка по выбранным блокам или комплексный разбор по всем шести: структура, IP, команда, контракты, данные, рост</p>
-                            </div>
-                        </div>
-                        <span class="products__card-price products__card-price--strong" data-i18n="p_card1_price">от 300 000 ₸</span>
-                    </div>
+<style>
+#xray{background:#0B1220}
+.xtabs{display:inline-flex;padding:5px;border-radius:999px;border:1px solid var(--line2);margin-top:30px}
+.xtabs button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:none;color:var(--mute);font-size:14px;transition:all .3s}
+#xray[data-view=f] [data-xv=f]{background:var(--mint);color:#070B14}
+#xray[data-view=i] [data-xv=i]{background:var(--amber);color:#070B14}
+.xmap{position:relative;flex:1 1 540px;aspect-ratio:560/520;max-width:620px;margin:0 auto}
+.xmap svg{position:absolute;inset:0;width:100%;height:100%}
+.xmap line{stroke:rgba(159,216,196,.35);stroke-dasharray:4 6;transition:stroke .5s;animation:flow 3s linear infinite}
+#xray[data-view=i] .xmap line{stroke:rgba(255,201,122,.5)}
+.xcore{position:absolute;left:50%;top:50%;width:27%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid var(--acc);background:#0B1220;display:flex;align-items:center;justify-content:center;text-align:center;font:italic 500 clamp(18px,2.2vw,26px)/1.1 'Cormorant Garamond',serif;color:#fff}
+.xnode{position:absolute;transform:translate(-50%,-50%);width:clamp(130px,30%,182px);padding:12px 14px;border-radius:14px;background:#0B1220;border:1px solid rgba(159,216,196,.35);text-align:center;transition:border-color .5s}
+.xnode b{display:block;font-weight:400;font-size:15px;color:#fff}
+.xn{display:block;margin-top:5px;font-size:12px;line-height:1.4;color:var(--mint);transition:color .5s}
+#xray[data-view=i] .xnode{border-color:rgba(255,201,122,.6)}
+#xray[data-view=i] .xn{color:var(--amber)}
+#x-sum{margin-top:22px;font-size:15px;color:var(--mint);transition:color .5s}
+#xray[data-view=i] #x-sum{color:var(--amber)}
+@media(max-width:620px){.xmap{aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}.xmap svg,.xcore{display:none}.xnode{position:static;transform:none;width:auto}}
+</style>
+<section class="band dots" id="xray" data-view="f">
+<div class="wrap row" style="align-items:center">
+<div style="flex:1 1 380px" class="rv">
+<div class="lab">Глазами инвестора</div>
+<h2 style="margin-top:20px">Одна компания, <span class="it">два взгляда</span></h2>
+<p class="sub">Основатель видит работающий продукт. Инвестор видит, кому принадлежат код, доли и данные. Наша работа в том, чтобы эти картинки совпали до сделки.</p>
+<div class="xtabs" role="tablist"><button role="tab" data-xv="f">Взгляд основателя</button><button role="tab" data-xv="i">Взгляд инвестора</button></div>
+<div id="x-sum"></div>
+</div>
+<div class="xmap rv">
+<svg viewBox="0 0 560 520" preserveAspectRatio="none" aria-hidden="true"><line x1="280" y1="260" x2="280" y2="50"/><line x1="280" y1="260" x2="490" y2="150"/><line x1="280" y1="260" x2="490" y2="370"/><line x1="280" y1="260" x2="280" y2="470"/><line x1="280" y1="260" x2="70" y2="370"/><line x1="280" y1="260" x2="70" y2="150"/></svg>
+<div class="xcore">Ваша компания</div>
+<div class="xnode" style="left:50%;top:9.6%" data-f="Делим все поровну" data-i="Соглашения нет, вестинга нет"><b>Основатели</b><span class="xn"></span></div>
+<div class="xnode" style="left:87.5%;top:28.8%" data-f="Продукт работает" data-i="Права у фрилансера, знак на основателе"><b>Код и бренд</b><span class="xn"></span></div>
+<div class="xnode" style="left:87.5%;top:71.2%" data-f="Сильная команда" data-i="Опционы обещаны устно"><b>Команда</b><span class="xn"></span></div>
+<div class="xnode" style="left:50%;top:90.4%" data-f="10 000 пользователей" data-i="Согласий на обработку нет"><b>Данные</b><span class="xn"></span></div>
+<div class="xnode" style="left:12.5%;top:71.2%" data-f="Первые контракты" data-i="Ответственность не ограничена"><b>Клиенты</b><span class="xn"></span></div>
+<div class="xnode" style="left:12.5%;top:28.8%" data-f="Холдинг уже открыт" data-i="Холдинг не владеет ТОО"><b>Структура</b><span class="xn"></span></div>
+</div>
+</div>
+</section>
 
-                    <div class="products__card fade-in">
-                        <div class="products__card-left">
-                            <div class="products__card-icon">
-                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                    <rect x="2" y="6" width="16" height="11" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                                    <path d="M6 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke="currentColor" stroke-width="1.5"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="products__card-title" data-i18n="p_card2_title">Юрисдикции — МФЦА и Astana Hub</h3>
-                                <p class="products__card-desc" data-i18n="p_card2_desc">Открытие компании и сопровождение входа в экосистему</p>
-                            </div>
-                        </div>
-                        <span class="products__card-price" data-i18n="p_card2_price">по запросу</span>
-                    </div>
+<style>
+.slsbox{border-radius:22px;border:1px solid var(--line2);background:var(--bg2);overflow:hidden}
+.slsbar{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center}
+.slsbar i{width:10px;height:10px;border-radius:50%;background:#2A3348}
+.mat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mat div{padding:14px;border-radius:14px;background:rgba(255,255,255,.025);border:1px solid var(--line)}
+.mat b{display:block;font-weight:400;font-size:14px;color:#fff}
+.mat span{display:flex;justify-content:space-between;margin-top:8px;font:500 11px 'JetBrains Mono',monospace}
+#sls-ring{transition:stroke-dasharray 1.8s cubic-bezier(.2,.7,.2,1)}
+.tier .num{font-size:38px;margin-top:8px}
+.tier p{margin:14px 0 0;font-size:15px;color:var(--mute)}
+</style>
+<section class="band" id="sls">
+<div class="wrap">
+<div class="row" style="align-items:center">
+<div style="flex:1 1 420px" class="rv">
+<div class="lab acc">Fenix SLS · наша разработка</div>
+<h2 style="margin-top:20px">Узнайте, где у компании <span class="it">юридические риски</span></h2>
+<p class="sub">Отвечаете на вопросы о бизнесе онлайн и получаете индекс юридической готовности, карту рисков по 8 направлениям и план действий по приоритетам. Документы загружать не нужно.</p>
+<div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 24px;font-size:15px">
+<span><span style="color:var(--acc)">●</span> Индекс готовности из 100</span><span><span style="color:var(--acc)">●</span> Реестр ключевых рисков</span><span><span style="color:var(--acc)">●</span> Что уже выстроено</span><span><span style="color:var(--acc)">●</span> Единый план действий</span>
+</div>
+<div class="btns" style="margin-top:32px"><a class="btn" href="https://fenixsls.org">Начать диагностику</a><button class="btn ghost" data-open="report">Посмотреть пример отчета</button></div>
+<p class="small" style="margin-top:14px;color:var(--faint)">Диагностика показывает риски, но не заменяет проверку документов юристом</p>
+</div>
+<div style="flex:1 1 520px" class="rv" id="sls-demo">
+<div class="slsbox">
+<div class="slsbar"><i></i><i></i><i></i><span class="mono small" style="margin-left:10px;color:var(--faint)">fenixsls.org · отчет</span></div>
+<div style="padding:24px">
+<div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+<svg viewBox="0 0 128 128" style="width:120px;height:120px;transform:rotate(-90deg);flex:none" aria-hidden="true"><circle cx="64" cy="64" r="54" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="10"/><circle id="sls-ring" cx="64" cy="64" r="54" fill="none" stroke="var(--amber)" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 340"/></svg>
+<div data-watch><div class="lab" style="font-size:11px">Индекс готовности</div><div style="margin-top:6px"><span class="num" data-count="69">69</span> <span class="small">/ 100</span></div><div style="margin-top:6px;color:var(--amber);font-size:15px">Требует внимания</div></div>
+</div>
+<div class="mat" style="margin-top:20px">
+<div><b>Сооснователи</b><span style="color:var(--mint)"><em style="font-style:normal">УСТОЙЧИВО</em>100</span></div>
+<div><b>Корп. структура</b><span style="color:var(--faint)"><em style="font-style:normal">НЕ ПРИМЕНИМО</em>·</span></div>
+<div><b>Интеллект. собственность</b><span style="color:var(--mint)"><em style="font-style:normal">УСТОЙЧИВО</em>100</span></div>
+<div><b>Команда</b><span style="color:var(--faint)"><em style="font-style:normal">НЕ ПРИМЕНИМО</em>·</span></div>
+<div><b>Продукт и пользователи</b><span style="color:var(--amber)"><em style="font-style:normal">ПРОБЕЛЫ</em>43</span></div>
+<div><b>Данные и ИИ</b><span style="color:var(--coral)"><em style="font-style:normal">КРИТИЧНО</em>18</span></div>
+<div><b>Договоры</b><span style="color:var(--faint)"><em style="font-style:normal">НЕ ПРИМЕНИМО</em>·</span></div>
+<div><b>Готовность к раунду</b><span style="color:var(--faint)"><em style="font-style:normal">НЕ ПРИМЕНИМО</em>·</span></div>
+</div>
+<p class="small" style="margin:14px 0 0;color:var(--faint)">Пример отчета на тестовых данных</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid g3" style="margin-top:64px">
+<div class="card tier spot hov rv"><div class="lab">Самостоятельно</div><h3 style="margin-top:14px">Fenix SLS</h3><div class="num">19 990 ₸</div><p>Понять юридическое состояние компании и что исправлять первым.</p><a class="btn ghost" href="https://fenixsls.org" style="margin-top:22px">Начать</a></div>
+<div class="card tier spot hov rv" style="border-color:color-mix(in srgb,var(--acc) 50%,transparent);background:rgba(143,176,255,.06)"><div class="lab acc">С юристом</div><h3 style="margin-top:14px">Fenix SLS и разбор юриста</h3><div class="num">90 990 ₸</div><p>Созвон, на котором юрист объясняет отчет простыми словами и предлагает план.</p><a class="btn" href="https://fenixsls.org" style="margin-top:22px">Выбрать</a></div>
+<div class="card tier spot hov rv"><div class="lab">Углубленно</div><h3 style="margin-top:14px">Проверка документов юристом</h3><div class="num">от 300 000 ₸</div><p>Корпоративные документы, договоры, права на продукт и заключение.</p><a class="btn ghost" href="https://t.me/fenixlaw" style="margin-top:22px">Обсудить</a></div>
+</div>
+</div>
+</section>
 
-                    <div class="products__card fade-in">
-                        <div class="products__card-left">
-                            <div class="products__card-icon">
-                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                    <path d="M4 7h12M4 7l3-3M16 7l-3-3M16 13H4M16 13l-3 3M4 13l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="products__card-title" data-i18n="p_card3_title">Структура и капитал</h3>
-                                <p class="products__card-desc" data-i18n="p_card3_desc">Соглашения между сооснователями, передача прав ИС, структурирование инвестиционных сделок</p>
-                            </div>
-                        </div>
-                        <span class="products__card-price">от $1 000</span>
-                    </div>
+<section class="band alt" id="help">
+<div class="wrap">
+<div class="head rv"><div class="lab">Чем поможем</div><h2>Найдите <span class="it">свою ситуацию</span></h2></div>
+<div class="grid g3">
+<a class="card spot rv" href="https://t.me/fenixlaw" style="min-height:240px;justify-content:space-between;gap:24px"><div><div class="mono small" style="color:var(--acc)">Старт</div><h3 style="margin-top:14px">Запускаю стартап</h3><p class="small" style="margin:10px 0 0;color:var(--mute);font-size:15px">Форма компании, договоренности основателей, права на технологию.</p></div><div style="border-top:1px solid var(--line);padding-top:16px"><div class="lab" style="font-size:11px">Результат</div><div style="display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px"><span style="color:#fff">Компания и договоренности, понятные инвестору</span><span style="flex:none">Обсудить →</span></div></div></a>
+<a class="card spot rv" href="https://t.me/fenixlaw" style="min-height:240px;justify-content:space-between;gap:24px"><div><div class="mono small" style="color:var(--acc)">Продукт</div><h3 style="margin-top:14px">Делаю цифровой продукт</h3><p class="small" style="margin:10px 0 0;color:var(--mute);font-size:15px">Юридическая модель приложения, маркетплейса, SaaS или ИИ-сервиса и документы под нее.</p></div><div style="border-top:1px solid var(--line);padding-top:16px"><div class="lab" style="font-size:11px">Результат</div><div style="display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px"><span style="color:#fff">Юридическая схема и документы под ваш продукт</span><span style="flex:none">Обсудить →</span></div></div></a>
+<a class="card spot rv" href="https://t.me/fenixlaw" style="min-height:240px;justify-content:space-between;gap:24px"><div><div class="mono small" style="color:var(--acc)">Защита</div><h3 style="margin-top:14px">Хочу защитить компанию</h3><p class="small" style="margin:10px 0 0;color:var(--mute);font-size:15px">Права на продукт, договоры с командой и клиентами, персональные данные.</p></div><div style="border-top:1px solid var(--line);padding-top:16px"><div class="lab" style="font-size:11px">Результат</div><div style="display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px"><span style="color:#fff">Права и договоры закреплены за компанией</span><span style="flex:none">Обсудить →</span></div></div></a>
+<a class="card spot rv" href="https://t.me/fenixlaw" style="min-height:240px;justify-content:space-between;gap:24px"><div><div class="mono small" style="color:var(--acc)">Раунд</div><h3 style="margin-top:14px">Привлекаю инвестиции</h3><p class="small" style="margin:10px 0 0;color:var(--mute);font-size:15px">Проверка глазами инвестора, data room, SAFE или заем, сопровождение до закрытия.</p></div><div style="border-top:1px solid var(--line);padding-top:16px"><div class="lab" style="font-size:11px">Результат</div><div style="display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px"><span style="color:#fff">Компания готова к проверке и сделке</span><span style="flex:none">Обсудить →</span></div></div></a>
+<a class="card spot rv" href="https://t.me/fenixlaw" style="min-height:240px;justify-content:space-between;gap:24px"><div><div class="mono small" style="color:var(--acc)">Структура</div><h3 style="margin-top:14px">Выхожу на зарубежные рынки</h3><p class="small" style="margin:10px 0 0;color:var(--mute);font-size:15px">Холдинг в МФЦА, ADGM, DIFC или Delaware, перевод ТОО и прав на продукт.</p></div><div style="border-top:1px solid var(--line);padding-top:16px"><div class="lab" style="font-size:11px">Результат</div><div style="display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px"><span style="color:#fff">Структура группы для выхода на новые рынки</span><span style="flex:none">Обсудить →</span></div></div></a>
+<a class="card spot rv" href="https://t.me/fenixlaw" style="min-height:240px;justify-content:space-between;gap:24px"><div><div class="mono small" style="color:var(--acc)">Сопровождение</div><h3 style="margin-top:14px">Нужен постоянный юрист</h3><p class="small" style="margin:10px 0 0;color:var(--mute);font-size:15px">Внешний юридический отдел, который знает ваш продукт.</p></div><div style="border-top:1px solid var(--line);padding-top:16px"><div class="lab" style="font-size:11px">Результат</div><div style="display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px"><span style="color:#fff">Юрист, который знает ваш продукт изнутри</span><span style="flex:none">Обсудить →</span></div></div></a>
+</div>
+<div class="grid g2" style="margin-top:16px">
+<a class="card spot rv" href="investors.html" style="--acc:var(--amber);flex-direction:row;justify-content:space-between;align-items:center;gap:20px;border-color:rgba(255,201,122,.3)"><span><span class="lab" style="color:var(--amber)">Инвесторам</span><span style="display:block;margin-top:10px;font-size:21px;color:#fff">Due diligence (проверка компании) и структурирование сделки</span></span><span style="color:var(--amber);font-size:24px">→</span></a>
+<a class="card spot rv" href="government.html" style="--acc:var(--mint);flex-direction:row;justify-content:space-between;align-items:center;gap:20px;border-color:rgba(159,216,196,.3)"><span><span class="lab" style="color:var(--mint)">Госсектору и ассоциациям</span><span style="display:block;margin-top:10px;font-size:21px;color:#fff">Разработка и продвижение законодательных инициатив</span></span><span style="color:var(--mint);font-size:24px">→</span></a>
+</div>
+</div>
+</section>
 
-                    <div class="products__card fade-in">
-                        <div class="products__card-left">
-                            <div class="products__card-icon">
-                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                    <path d="M10 2L3 5.5v5c0 4 3 6.5 7 8.5 4-2 7-4.5 7-8.5v-5L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="products__card-title" data-i18n="p_card4_title">Операционная поддержка</h3>
-                                <p class="products__card-desc" data-i18n="p_card4_desc">Privacy Policy и Terms of Use, договоры с командой, постоянное юридическое сопровождение</p>
-                            </div>
-                        </div>
-                        <span class="products__card-price">от $1 500</span>
-                    </div>
-                </div>
-            </div>
+<style>
+.proc{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px}
+.proc-line{position:absolute;left:0;right:0;top:7px;height:1px;background:var(--line2)}
+.proc-line i{display:block;height:100%;width:0;background:var(--acc);transition:width 2.2s cubic-bezier(.2,.7,.2,1)}
+.in .proc-line i{width:100%}
+.proc .dot{display:block;width:15px;height:15px;border-radius:50%;background:var(--bg);border:1px solid var(--acc);position:relative}
+.proc>div:not(.proc-line){position:relative}
+.in .proc .dot{background:var(--acc);transition:background .4s}
+.proc h3{margin-top:24px;font-size:21px}.proc p{margin:10px 0 0;font-size:15px;color:var(--mute)}
+@media(max-width:560px){.proc-line{display:none}}
+</style>
+<section class="band" id="process">
+<div class="wrap">
+<div class="head rv"><div class="lab">Как проходит работа</div><h2>Цена и объем <span class="it">известны до начала работы</span></h2></div>
+<div class="rv">
+<div class="proc">
+<div class="proc-line"><i></i></div>
+<div><span class="dot"></span><h3>Рассказываете о задаче</h3><p>Короткий созвон или сообщение. Разбираемся в продукте и в том, что нужно.</p></div>
+<div><span class="dot" style="transition-delay:.5s"></span><h3>Получаете предложение</h3><p>Этапы, результат, сроки и фиксированная цена. Ни к чему не обязывает.</p></div>
+<div><span class="dot" style="transition-delay:1s"></span><h3>Работаем вместе</h3><p>Анализируем, готовим документы и согласовываем каждое решение с вами.</p></div>
+<div><span class="dot" style="transition-delay:1.5s"></span><h3>Передаем результат</h3><p>Документы, заключение или план дальнейших действий. За заключение юрист отвечает лично.</p></div>
+</div>
+</div>
+</div>
+</section>
 
-            <hr class="products__divider">
+<section class="band alt" id="cases">
+<div class="wrap">
+<div class="head rv" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:52px"><div><div class="lab" style="margin-bottom:20px">Кейсы</div><h2>Что мы уже <span class="it">решали</span></h2></div><p class="small" style="max-width:340px;margin:0">Детали проектов не раскрываем, работаем под NDA</p></div>
+<div class="grid g4">
+<div class="card spot hov rv" style="display:flex;flex-direction:column;gap:16px"><span class="pill" style="align-self:flex-start">ОАЭ · ADGM</span><h3>Выход IT-компании в Абу-Даби</h3><div><div class="lab" style="font-size:11px">Задача</div><p style="margin:6px 0 0;font-size:14px;color:var(--mute)">Понять, как зарегистрироваться в ADGM и выстроить корпоративный контур.</p></div><div><div class="lab" style="font-size:11px">Что сделали</div><p style="margin:6px 0 0;font-size:14px">Подготовили план выхода, сопроводили регистрацию и корпоративные документы.</p></div></div>
+<div class="card spot hov rv" style="display:flex;flex-direction:column;gap:16px"><span class="pill" style="align-self:flex-start">МФЦА · ХОЛДИНГ</span><h3>Две казахстанские компании под одним холдингом</h3><div><div class="lab" style="font-size:11px">Задача</div><p style="margin:6px 0 0;font-size:14px;color:var(--mute)">Перевести доли двух ТОО в холдинг МФЦА без ошибок у нотариуса.</p></div><div><div class="lab" style="font-size:11px">Что сделали</div><p style="margin:6px 0 0;font-size:14px">Проверили участников и права, подготовили решения и заранее согласовали пакет с нотариусом.</p></div></div>
+<div class="card spot hov rv" style="display:flex;flex-direction:column;gap:16px"><span class="pill" style="align-self:flex-start">ДАННЫЕ ДЕТЕЙ</span><h3>Продукт для детей и подростков</h3><div><div class="lab" style="font-size:11px">Задача</div><p style="margin:6px 0 0;font-size:14px;color:var(--mute)">Работать с чувствительными данными и не попасть в медицинское регулирование.</p></div><div><div class="lab" style="font-size:11px">Что сделали</div><p style="margin:6px 0 0;font-size:14px">Выстроили схему движения данных, оферту и политику конфиденциальности.</p></div></div>
+<div class="card spot hov rv" style="display:flex;flex-direction:column;gap:16px"><span class="pill" style="align-self:flex-start">ФИНТЕХ · МФЦА</span><h3>Финтех-компания с международной структурой</h3><div><div class="lab" style="font-size:11px">Задача</div><p style="margin:6px 0 0;font-size:14px;color:var(--mute)">Регистрация в МФЦА, передача прав на продукт, регуляторика и споры.</p></div><div><div class="lab" style="font-size:11px">Что сделали</div><p style="margin:6px 0 0;font-size:14px">Сопровождаем компанию комплексно, от структуры группы до претензионной работы.</p></div></div>
+</div>
+</div>
+</section>
 
-            <div class="products__group">
-                <p class="products__group-label" data-i18n="products_group_label">Для стартапов</p>
-                <div class="products__list">
-                    <div class="products__card fade-in">
-                        <div class="products__card-left">
-                            <div class="products__card-icon">
-                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                    <path d="M10 2a5 5 0 0 0-3 9v2h6v-2a5 5 0 0 0-3-9z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-                                    <path d="M8 17h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="products__card-title" data-i18n="p_card5_title">Стратегическая сессия</h3>
-                                <p class="products__card-desc" data-i18n="p_card5_desc">Структурный разбор вашей ситуации: риски, доли, права на продукт, готовность к инвестициям</p>
-                            </div>
-                        </div>
-                        <span class="products__card-price products__card-price--strong">$150</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<style>
+.rev{display:flex;flex-direction:column;gap:18px;padding:26px;border-radius:22px;border:1px solid var(--line2);background:var(--bg2)}
+.who{display:flex;gap:12px;align-items:center}
+.ava{width:42px;height:42px;border-radius:50%;background:rgba(143,176,255,.14);color:var(--acc);display:flex;align-items:center;justify-content:center;flex:none}
+.who b{display:block;font-weight:400;color:#fff;font-size:15px}.who span{font-size:13px;color:var(--dim)}
+.bub{padding:16px 18px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.05);font-size:15px;line-height:1.6;color:var(--ink)}
+.bub p{margin:0}.bub p+p{margin-top:10px}
+.bub.me{align-self:flex-end;border-radius:18px 18px 6px 18px;background:rgba(143,176,255,.16);color:#fff}
+</style>
+<section class="band" id="reviews">
+<div class="wrap" data-carousel data-auto="7000">
+<div class="head rv" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap"><div><div class="lab" style="margin-bottom:20px">Отзывы</div><h2>Что говорят <span class="it">основатели</span></h2></div><div class="arrows"><button data-prev aria-label="Предыдущий отзыв">←</button><button data-next aria-label="Следующий отзыв">→</button></div></div>
+<div class="scroller rv" tabindex="0" aria-label="Отзывы клиентов">
+<figure class="rev" style="margin:0"><figcaption class="who"><span class="ava">И</span><span><b>Ислам Бекжанов</b><span>CEO, Tasker</span></span></figcaption><blockquote class="bub" style="margin:0"><p>Редко встретишь IT-юриста, который говорит с фаундерами на одном языке. Тот случай, когда воркшоп дал больше практической пользы, чем крупные конференции - некоторую информацию по структурированию я услышал впервые.</p><p>Нариман Сайлоубекович разложил всё по полкам: от выбора между ИП и ТОО до фундаментальной разницы в работе через Астана Хаб и МФЦА. Для развития Tasker нам важно партнерство именно с такими экспертами, которые видят суть: от прозрачного Cap Table до "подводных камней" в отношениях с инвесторами и защиты интересов фаундеров.</p><p>Было "бомбически" - именно такой уровень экспертизы задает планку в Астана Хаб. Всем искренне рекомендую. Почаще зовите именно таких крутых специалистов!</p></blockquote></figure>
+<figure class="rev" style="margin:0"><figcaption class="who"><span class="ava">А</span><span><b>Акерке Татишева</b><span>Фаундер AI-стартапа</span></span></figcaption><blockquote class="bub" style="margin:0"><p>В AI-стартапах обычно все бегут пилить фичи, продавать и масштабироваться, а юридическую часть часто откладывают на потом. Но с ИИ так не работает. Юридические требования могут влиять даже на архитектуру продукта, поэтому лучше учитывать их с самого начала.</p><p>Ещё во время Startup Garage у нас была возможность консультироваться с профильными IT-юристами. Именно тогда мы познакомились с Нариманом и командой Fenix Law, с которыми продолжаем консультироваться до сих пор. Что особенно ценю в работе с ребятами, они не просто объясняют законодательство, а помогают понять, как учитывать его требования при развитии продукта, выстраивании стратегии и бизнес-процессов. Всё оперативно, по делу и без лишней юридической воды. От себя рекомендую другим IT- и AI-фаундерам.</p></blockquote></figure>
+<figure class="rev" style="margin:0"><figcaption class="who"><span class="ava">А</span><span><b>Аскат</b><span>Finergo IT Solutions</span></span></figcaption><blockquote class="bub" style="margin:0"><p>Нариман, добрый день! Еще раз хотел поблагодарить за проведенную сессию. Очень понравился Ваш подход - изучить все вопросы до обсуждения на сессии и предоставление полноценной презентации непосредственно на самой сессии. Все чётко и по делу. Успехов Вашей команде компании!</p></blockquote></figure>
+<figure class="rev" style="margin:0"><figcaption class="who"><span class="ava">К</span><span><b>Клиент Fenix Law</b><span>Переписка в Telegram</span></span></figcaption><blockquote class="bub" style="margin:0"><p>Нариман, спасибо вам огромное! детально прочитала, вы такую колоссальную работу проделали и так подробно нам все прописали. Рахмет большой! забираем изучать с юристом. Если будут вопросы, могу вам еще написать уточнить?</p></blockquote><div class="bub me">Конечно, я за свою работу отвечаю</div></figure>
+<figure class="rev" style="margin:0"><figcaption class="who"><span class="ava">Р</span><span><b>Руслан Бижанулы</b><span>Основатель стартапа</span></span></figcaption><blockquote class="bub" style="margin:0"><p>Всем рекомендую крутой специалист своего дела. Благодарю вас за поддержку моего стартапа. Работая с вами у меня появилась уверенность как создать договор компании и как обезопасить себя в дальнейших развитиях компании. Благодарю</p></blockquote></figure>
+</div>
+</div>
+</section>
 
-    <!-- ==================== METHOD ==================== -->
-    <section class="services section section--dark" id="method">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="method_label">Подход</span>
-                <h2 class="section__title" data-i18n="method_title">Как я смотрю на юридическую конструкцию</h2>
-                <p class="section__desc" data-i18n="method_desc">За каждым продуктом — один и тот же метод: не закрыть формальность, а собрать систему, которая выдержит рост</p>
-            </div>
-            <div class="services__grid">
-                <div class="services__card fade-in">
-                    <span class="services__card-num">01</span>
-                    <h3 class="services__card-title" data-i18n="method1_title">Системность, а не точечные правки</h3>
-                    <p class="services__card-desc" data-i18n="method1_desc">Документ всегда часть конструкции. Меняю один элемент — проверяю, как это отражается на остальных.</p>
-                </div>
-                <div class="services__card fade-in">
-                    <span class="services__card-num">02</span>
-                    <h3 class="services__card-title" data-i18n="method2_title">Решения на годы вперёд</h3>
-                    <p class="services__card-desc" data-i18n="method2_desc">Смотрю не только на сегодняшнюю задачу, но и на то, как структура поведёт себя при раунде, росте команды или выходе на новый рынок.</p>
-                </div>
-                <div class="services__card fade-in">
-                    <span class="services__card-num">03</span>
-                    <h3 class="services__card-title" data-i18n="method3_title">Понимание регулятора изнутри</h3>
-                    <p class="services__card-desc" data-i18n="method3_desc">Опыт работы в государственных структурах — вижу логику требований не как внешний наблюдатель, а как человек, который их формулировал.</p>
-                </div>
-                <div class="services__card fade-in">
-                    <span class="services__card-num">04</span>
-                    <h3 class="services__card-title" data-i18n="method4_title">Язык продукта, не только документов</h3>
-                    <p class="services__card-desc" data-i18n="method4_desc">Понимаю, как устроен код, данные и юнит-экономика — поэтому документ соответствует тому, что реально происходит в бизнесе.</p>
-                </div>
-                <div class="services__card fade-in">
-                    <span class="services__card-num">05</span>
-                    <h3 class="services__card-title" data-i18n="method5_title">Приоритизация, а не список задач</h3>
-                    <p class="services__card-desc" data-i18n="method5_desc">Не все риски одинаково срочны. Показываю, что нужно закрыть сейчас, а что можно отложить без вреда для бизнеса.</p>
-                </div>
-                <div class="services__card fade-in">
-                    <span class="services__card-num">06</span>
-                    <h3 class="services__card-title" data-i18n="method6_title">Мост между юрисдикциями</h3>
-                    <p class="services__card-desc" data-i18n="method6_desc">Опыт в МФЦА, Astana Hub и трансграничных структурах — помогаю не выбрать юрисдикцию наугад, а понять последствия выбора.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band alt" id="why">
+<div class="wrap">
+<div class="head rv"><div class="lab">Почему Fenix Law</div><h2>Понимаем, как устроен <span class="it">технологический бизнес</span></h2></div>
+<div class="grid g3">
+<div class="card spot hov rv"><div class="mono small" style="color:var(--acc)">Специализация</div><h3 style="margin-top:12px">Не нужно объяснять, что такое SaaS, API или SAFE</h3><p style="margin:10px 0 0;font-size:15px;color:var(--mute)">Работаем с технологическими компаниями, их основателями и инвесторами.</p></div>
+<div class="card spot hov rv"><div class="mono small" style="color:var(--acc)">Регулирование</div><h3 style="margin-top:12px">Знаем, как пишутся нормы, изнутри</h3><p style="margin:10px 0 0;font-size:15px;color:var(--mute)">Опыт в министерствах и участие в разработке норм для инновационных проектов.</p></div>
+<div class="card spot hov rv"><div class="mono small" style="color:var(--acc)">Технологии</div><h3 style="margin-top:12px">Свои системы, личная ответственность</h3><p style="margin:10px 0 0;font-size:15px;color:var(--mute)">Fenix SLS и Fenix DD ускоряют проверку, а за заключение отвечает юрист.</p></div>
+</div>
+</div>
+</section>
 
-    <!-- ==================== STRATEGIC SESSION ==================== -->
-    <section class="session session--compact section" id="session">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="session_label">Для стартапов</span>
-                <h2 class="section__title" data-i18n="session_title">Стратегическая сессия — $150</h2>
-                <p class="section__desc" data-i18n="session_desc">Не общий созвон и не абстрактные советы. Структурный разбор вашей ситуации: риски, доли, права на продукт — с готовой картой действий на выходе.</p>
-            </div>
-            <div class="session__results session__results--centered fade-in">
-                <div class="session__result">
-                    <div class="session__result-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                            <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
-                        </svg>
-                    </div>
-                    <span data-i18n="session_result1">Ясная карта рисков</span>
-                </div>
-                <div class="session__result">
-                    <div class="session__result-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                            <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
-                        </svg>
-                    </div>
-                    <span data-i18n="session_result2">Понимание слабых мест</span>
-                </div>
-                <div class="session__result">
-                    <div class="session__result-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                            <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
-                        </svg>
-                    </div>
-                    <span data-i18n="session_result3">Приоритеты: что сначала, что потом</span>
-                </div>
-            </div>
-            <div class="session__cta fade-in">
-                <a href="https://t.me/Fenixlaw" class="btn btn--primary btn--large" target="_blank" rel="noopener" data-i18n="session_btn">Записаться на стратегическую сессию</a>
-            </div>
-        </div>
-    </section>
+<style>
+.fd{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:64px;align-items:start}
+.fd-photo{position:relative;border-radius:28px;overflow:hidden;background:radial-gradient(circle at 50% 38%,rgba(143,176,255,.16),transparent 62%),#0A0F1C;border:1px solid var(--line2);aspect-ratio:4/5}
+.fd-photo img{position:absolute;left:0;right:0;bottom:0;width:100%;height:96%;object-fit:contain;object-position:bottom}
+.fd-badge{position:absolute;left:18px;bottom:18px;right:18px;padding:14px 16px;border-radius:16px;background:rgba(7,11,20,.88);backdrop-filter:blur(8px);border:1px solid var(--line2)}
+.fd-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fd-stats .num{font-size:40px}.fd-stats p{margin:8px 0 0;font-size:13px;color:var(--dim);line-height:1.4}
+.fd-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.fd-col{padding:22px;border-radius:18px;border:1px solid var(--line2);background:rgba(255,255,255,.015)}
+.fd-col ul{list-style:none;margin:14px 0 0;padding:0}
+.fd-col li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;color:#fff}
+.fd-col li span{display:block;font-size:13px;color:var(--dim)}
+.fd-key{margin-top:14px;display:flex;gap:18px;align-items:flex-start;padding:22px 24px;border-radius:18px;background:rgba(143,176,255,.06);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent)}
+.fd-key b{font:500 12px 'JetBrains Mono',monospace;color:var(--acc);flex:none;padding-top:3px}
+@media(max-width:980px){.fd{grid-template-columns:1fr}.fd-photo{max-width:420px}.fd-cols{grid-template-columns:1fr}.fd-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="founder">
+<div class="wrap fd">
+<div class="fd-photo rv"><img src="assets/img/nariman.webp" alt="Нариман Исанов, управляющий партнер Fenix Law"><div class="fd-badge"><div style="color:#fff;font-size:17px">Нариман Исанов</div><div class="small" style="margin-top:2px">Основатель и управляющий партнер Fenix Law</div></div></div>
+<div class="rv">
+<div class="lab">Кто ведет ваш проект</div>
+<h2 style="margin-top:20px">Смотрю на бизнес глазами <span class="it">юриста и регулятора</span></h2>
+<p class="sub">Сначала семь лет на руководящих позициях в госсекторе, где пишутся правила для технологий. Теперь помогаю компаниям и инвесторам работать по этим правилам и лично отвечаю за каждое заключение.</p>
+<div class="fd-stats" data-watch>
+<div><span class="num" data-count="11" data-suffix="+">11+</span><p>лет в праве, инновациях и технологиях</p></div>
+<div><span class="num" data-count="7">7</span><p>лет на руководящих позициях в госсекторе</p></div>
+<div><span class="num" data-count="5">5</span><p>законодательных инициатив доведены до принятия</p></div>
+<div><span class="num" data-count="100" data-suffix="+">100+</span><p>разборов юридической структуры стартапов</p></div>
+</div>
+<div class="fd-cols">
+<div class="fd-col"><div class="lab acc" style="font-size:11px">Госсектор</div><ul><li>Министерство цифрового развития<span>цифровое регулирование</span></li><li>Министерство юстиции</li><li>QazInnovations</li></ul></div>
+<div class="fd-col"><div class="lab acc" style="font-size:11px">Международные проекты</div><ul><li>ОБСЕ</li><li>Всемирный банк</li></ul></div>
+<div class="fd-col"><div class="lab acc" style="font-size:11px">Сейчас</div><ul><li>Fenix Law<span>управляющий партнер</span></li><li>Палата юридических консультантов<span>член палаты</span></li><li>Astana Hub<span>эксперт и спикер программ</span></li></ul></div>
+</div>
+<div class="fd-key"><b>ПРИМЕР</b><p style="margin:0;font-size:15px">В Министерстве цифрового развития курировал разработку норм о регуляторной песочнице. Сегодня это экспериментальный режим для апробирования инновационных проектов, статья 241-10 Предпринимательского кодекса.</p></div>
+</div>
+</div>
+</section>
 
-    <!-- ==================== PROCESS ==================== -->
-    <section class="process section section--light" id="process">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="process_label">Процесс</span>
-                <h2 class="section__title" data-i18n="process_title">Как проходит работа</h2>
-            </div>
-            <div class="process__steps">
-                <div class="process__step fade-in">
-                    <div class="process__step-num">01</div>
-                    <div class="process__step-line"></div>
-                    <h3 class="process__step-title" data-i18n="proc1_title">Вводный контакт</h3>
-                    <p class="process__step-desc" data-i18n="proc1_desc">Короткий разговор, чтобы понять вашу ситуацию и определить, чем именно я могу быть полезен</p>
-                </div>
-                <div class="process__step fade-in">
-                    <div class="process__step-num">02</div>
-                    <div class="process__step-line"></div>
-                    <h3 class="process__step-title" data-i18n="proc2_title">Сбор контекста</h3>
-                    <p class="process__step-desc" data-i18n="proc2_desc">Изучаю документы, структуру, договоры — всё, что нужно для качественного разбора</p>
-                </div>
-                <div class="process__step fade-in">
-                    <div class="process__step-num">03</div>
-                    <div class="process__step-line"></div>
-                    <h3 class="process__step-title" data-i18n="proc3_title">Стратегическая сессия</h3>
-                    <p class="process__step-desc" data-i18n="proc3_desc">Детальный разбор вашей ситуации: риски, слабые места, возможности, структура</p>
-                </div>
-                <div class="process__step fade-in">
-                    <div class="process__step-num">04</div>
-                    <div class="process__step-line"></div>
-                    <h3 class="process__step-title" data-i18n="proc4_title">Рекомендации и план</h3>
-                    <p class="process__step-desc" data-i18n="proc4_desc">Конкретные следующие шаги с приоритетами — что делать сначала, что потом, что можно отложить</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<style>
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.mcard{display:flex;flex-direction:column;gap:14px;padding:28px;border-radius:22px;border:1px solid var(--line2);background:#070B14;color:var(--ink);transition:border-color .25s,transform .25s}
+.mcard:hover{border-color:color-mix(in srgb,var(--acc) 55%,transparent);transform:translateY(-3px);color:var(--ink)}
+.mtop{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.mlogo{padding:8px 12px;border-radius:10px;background:#fff;color:#0B1220;font-weight:600;font-size:14px;letter-spacing:-.01em}
+.mcard h3{font-size:20px;line-height:1.35}
+.mdesc{font-size:15px;color:var(--mute);flex:1}
+.mmore{color:var(--acc);font-size:15px}
+</style>
+<section class="band alt" id="media" style="padding:96px 0">
+<div class="wrap">
+<div class="head rv" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px"><div><div class="lab" style="margin-bottom:18px">СМИ о нас</div><h2 style="font-size:clamp(30px,3.4vw,44px)">Наши комментарии <span class="it">и интервью в СМИ</span></h2></div><p class="small" style="margin:0;max-width:340px">Делимся экспертным мнением о праве, стартапах и регулировании</p></div>
+<div class="mgrid">
+<a class="mcard rv" href="https://raem.kz/e-quryltai-ii-proverka-zakonov/">
+<span class="mtop"><span class="mlogo" aria-hidden="true">RAEM.KZ</span><span class="mono small" style="color:var(--faint)">КОММЕНТАРИЙ · 28 ноября 2026</span></span>
+<h3>ИИ проверяет казахстанские законопроекты. Юристы объясняют, где застревают поправки</h3>
+<span class="mdesc">Где ИИ помогает в нормотворчестве и почему решение, какую норму менять, остается за людьми</span>
+<span class="mmore">Читать статью →</span>
+</a>
+<a class="mcard rv" href="https://raem.kz/kofebox-franshiza-vozvrat-deneg/">
+<span class="mtop"><span class="mlogo" aria-hidden="true">RAEM.KZ</span><span class="mono small" style="color:var(--faint)">КОММЕНТАРИЙ · 4 ноября 2026</span></span>
+<h3>«CoffeeBox»: покупатели франшизы выиграли суды, но не могут вернуть деньги</h3>
+<span class="mdesc">Почему выигранный суд еще не возврат денег и что на самом деле покупает франчайзи</span>
+<span class="mmore">Читать статью →</span>
+</a>
+<a class="mcard rv" href="https://raem.kz/my-zhe-pozhali-ruki-pochemu-druzhba-ne-spasaet-startap-kogda-prihodyat-dengi/">
+<span class="mtop"><span class="mlogo" aria-hidden="true">RAEM.KZ</span><span class="mono small" style="color:var(--faint)">ИНТЕРВЬЮ · 23 сентября 2026</span></span>
+<h3>«Мы же пожали руки»: почему дружба не спасает стартап, когда приходят деньги</h3>
+<span class="mdesc">Об устных договоренностях фаундеров, проверке инвестором и юридической архитектуре</span>
+<span class="mmore">Читать интервью →</span>
+</a>
+</div>
+</div>
+</section>
 
-    <!-- ==================== LEGAL AUDIT ==================== -->
-    <section class="audit section section--dark" id="audit">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="audit_label">Для технологических компаний</span>
-                <h2 class="section__title" data-i18n="audit_title">Юридический аудит</h2>
-                <p class="section__desc" data-i18n="audit_desc">Способ понять, где юридическая конструкция бизнеса уже не соответствует его текущему состоянию — и исправить это до того, как риски ударят по деньгам, репутации и устойчивости бизнеса.</p>
-                <div class="audit__price-pill" data-i18n="audit_price_pill">Быстрая проверка — от 300 000 ₸ · Комплексный разбор по всем блокам — от 700 000 ₸</div>
-            </div>
+<style>
+.logos{display:flex;gap:64px;align-items:center;padding:12px 32px}
+.logos img{height:34px;width:auto;opacity:.6;transition:opacity .3s;flex:none}
+.logos img.tall{height:56px}
+.logos img:hover{opacity:1}
+.ah{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:40px;border-radius:26px;border:1px solid color-mix(in srgb,var(--acc) 40%,transparent);background:rgba(143,176,255,.05)}
+.ah-logo{margin-top:16px;padding:22px 26px;border-radius:18px;background:#F4F5F7;display:inline-block;max-width:100%}.ah-logo img{width:240px;max-width:100%;height:auto}
+.ah ul{margin:0;padding:0;list-style:none;flex:1 1 420px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px 28px}
+.ah li{padding-top:14px;border-top:1px solid var(--line2);font-size:15px;color:var(--ink)}
+.ah li b{display:block;font-weight:400;font-size:28px;color:#fff}
+</style>
+<section class="band" id="clients">
+<div class="wrap">
+<div class="head rv" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap"><div><div class="lab" style="margin-bottom:20px">Клиенты</div><h2>Лишь некоторые <span class="it">наши клиенты</span></h2></div><p class="small" style="margin:0;max-width:380px">И еще более 100 разборов юридических конструкций стартапов, в том числе в рамках программ Astana Hub</p></div>
+</div>
+<div class="marq rv" aria-label="Логотипы клиентов">
+<div class="track">
+<div class="logos"><img src="assets/img/clients/youtrade.webp" alt="YouTrade" class="tall"><img src="assets/img/clients/senseseven.webp" alt="SenseSeven" class="tall"><img src="assets/img/clients/wideloop.webp" alt="WideLoop"><img src="assets/img/clients/manyboost.webp" alt="ManyBoost"><img src="assets/img/clients/voiceclinic.webp" alt="VoiceClinic"><img src="assets/img/clients/printo.webp" alt="Printo"><img src="assets/img/clients/berneiz.webp" alt="Berneiz" class="tall"></div>
+<div class="logos" aria-hidden="true"><img src="assets/img/clients/youtrade.webp" alt="" class="tall"><img src="assets/img/clients/senseseven.webp" alt="" class="tall"><img src="assets/img/clients/wideloop.webp" alt=""><img src="assets/img/clients/manyboost.webp" alt=""><img src="assets/img/clients/voiceclinic.webp" alt=""><img src="assets/img/clients/printo.webp" alt=""><img src="assets/img/clients/berneiz.webp" alt="" class="tall"></div>
+</div>
+</div>
+<div class="wrap" style="margin-top:72px">
+<div class="ah rv">
+<div style="flex:0 1 340px"><div class="lab acc">Партнерство</div><div class="ah-logo"><img src="assets/img/astana-hub.webp" alt="Astana Hub"></div><p class="small" style="margin:14px 0 0">Работаем с международным технопарком IT-стартапов как юристы и эксперты его программ</p></div>
+<ul>
+<li><b data-count="100" data-suffix="+">100+</b>разборов юридической структуры стартапов</li>
+<li><b>Startup Garage · Startup Orda · Tech Incubator</b>венчурный юрист программ</li>
+<li><b>«Юридический скелет стартапа»</b>вебинары и офлайн-воркшопы для участников Хаба</li>
+<li><b>Нормотворчество</b>экспертная работа по развитию регулирования</li>
+</ul>
+</div>
+</div>
+</section>
 
-            <div class="audit__grid">
-                <div class="audit__card fade-in">
-                    <span class="audit__card-num">01</span>
-                    <h3 class="audit__card-title" data-i18n="audit1_title">Корпоративная структура и контроль</h3>
-                    <p class="audit__card-desc" data-i18n="audit1_desc">Проверяю актуальность корпоративной конструкции, распределение долей, механизмы контроля и защиты от нежелательных изменений.</p>
-                </div>
-                <div class="audit__card fade-in">
-                    <span class="audit__card-num">02</span>
-                    <h3 class="audit__card-title" data-i18n="audit2_title">Права на продукт и IP-цепочка</h3>
-                    <p class="audit__card-desc" data-i18n="audit2_desc">Анализирую, кому принадлежат код, дизайн, алгоритмы и контент. Проверяю передачу прав от всех участников разработки.</p>
-                </div>
-                <div class="audit__card fade-in">
-                    <span class="audit__card-num">03</span>
-                    <h3 class="audit__card-title" data-i18n="audit3_title">Команда, подрядчики и доступы</h3>
-                    <p class="audit__card-desc" data-i18n="audit3_desc">Смотрю на договорной контур с сотрудниками, фрилансерами и подрядчиками. Проверяю конфиденциальность, неконкуренцию и передачу результатов работы.</p>
-                </div>
-                <div class="audit__card fade-in">
-                    <span class="audit__card-num">04</span>
-                    <h3 class="audit__card-title" data-i18n="audit4_title">Клиентские и партнёрские договоры</h3>
-                    <p class="audit__card-desc" data-i18n="audit4_desc">Анализирую пользовательские соглашения, договоры с партнёрами и контрагентами на предмет рисков, дисбалансов и слабых мест.</p>
-                </div>
-                <div class="audit__card fade-in">
-                    <span class="audit__card-num">05</span>
-                    <h3 class="audit__card-title" data-i18n="audit5_title">Персональные данные и публичные документы</h3>
-                    <p class="audit__card-desc" data-i18n="audit5_desc">Проверяю политики обработки данных, согласия, условия использования сервиса. Соответствие требованиям законодательства о защите персональных данных.</p>
-                </div>
-                <div class="audit__card fade-in">
-                    <span class="audit__card-num">06</span>
-                    <h3 class="audit__card-title" data-i18n="audit6_title">Структура роста и юрисдикционные риски</h3>
-                    <p class="audit__card-desc" data-i18n="audit6_desc">Оцениваю готовность структуры к масштабированию, привлечению инвестиций и выходу в новые юрисдикции. Выявляю узкие места, которые могут заблокировать рост.</p>
-                </div>
-            </div>
+<section class="band alt" id="faq">
+<div class="wrap" style="max-width:1000px">
+<h2 class="rv">Частые <span class="it">вопросы</span></h2>
+<div style="margin-top:40px;border-top:1px solid var(--line)" class="rv">
+<div class="acc-item open"><button aria-expanded="true">Я только запускаю стартап. Не рано ли к юристу?<span>+</span></button><div class="acc-body"><div><p>Это самое дешевое время. Доли, права на код и договоры с первыми разработчиками проще оформить в начале, чем исправлять перед раундом.</p></div></div></div>
+<div class="acc-item"><button aria-expanded="false">Я не знаю, какие документы мне нужны<span>+</span></button><div class="acc-body"><div><p>Это нормально. Начните с Fenix SLS или короткого созвона. Сначала мы разбираемся в продукте и только потом говорим, какие документы нужны.</p></div></div></div>
+<div class="acc-item"><button aria-expanded="false">Сколько стоят услуги?<span>+</span></button><div class="acc-body"><div><p>Диагностика 19 990 ₸, с разбором юриста 90 990 ₸. Остальные услуги по фиксированной цене за этап, которую согласуем до начала работы. Услуги не облагаются НДС.</p></div></div></div>
+<div class="acc-item"><button aria-expanded="false">Нужно ли передавать документы для диагностики?<span>+</span></button><div class="acc-body"><div><p>Нет. Fenix SLS работает по ответам на вопросы. Документы понадобятся, только если вы закажете углубленную проверку.</p></div></div></div>
+<div class="acc-item"><button aria-expanded="false">Может ли Fenix SLS заменить юриста?<span>+</span></button><div class="acc-body"><div><p>Нет. Система показывает, где риски и что проверить. Отчет не является юридическим заключением. Проверку документов и заключение делает юрист.</p></div></div></div>
+<div class="acc-item"><button aria-expanded="false">Вы работаете только с участниками Astana Hub?<span>+</span></button><div class="acc-body"><div><p>Нет. Работаем с компаниями в Казахстане, МФЦА, ОАЭ и Delaware, независимо от статуса.</p></div></div></div>
+<div class="acc-item"><button aria-expanded="false">Вы работаете с инвесторами и госорганами?<span>+</span></button><div class="acc-body"><div><p>Да. Для инвесторов проводим due diligence (проверку компании) и сопровождаем сделки, для госорганов и ассоциаций ведем законодательные инициативы.</p></div></div></div>
+</div>
+</div>
+</section>
 
-            <div class="audit__hub fade-in">
-                <div class="audit__hub-badge" data-i18n="audit_hub_badge">Только для участников Астана Хаб</div>
-                <h3 class="audit__hub-title" data-i18n="audit_hub_title">Дополнительный блок</h3>
-                <p class="audit__hub-text" data-i18n="audit_hub_text">Соответствие договорной базы приоритетным видам деятельности Астана Хаб — проверяю, насколько текущая юридическая конструкция компании соответствует требованиям и возможностям, которые даёт статус участника.</p>
-            </div>
+<section class="band dots" id="contacts" style="position:relative;overflow:hidden">
+<img src="assets/img/phoenix.webp" alt="" aria-hidden="true" style="position:absolute;right:-80px;top:20px;width:min(580px,70vw);opacity:.16;pointer-events:none">
+<div class="wrap" style="position:relative">
+<h2 class="rv" style="font-size:clamp(38px,5.2vw,72px);max-width:900px">Начните с понимания <span class="it">юридического состояния бизнеса</span></h2>
+<div class="btns rv" style="margin-top:40px"><a class="btn" href="https://fenixsls.org">Проверить компанию · 19 990 ₸</a><a class="btn ghost" href="https://t.me/fenixlaw">Обсудить задачу с юристом</a></div>
+<div class="grid g4 rv" style="margin-top:64px">
+<div><div class="lab" style="font-size:11px">Телефон, WhatsApp</div><a href="https://wa.me/77005591377" style="display:block;margin-top:8px;color:#fff;font-size:18px">+7 700 559 1377</a></div>
+<div><div class="lab" style="font-size:11px">Telegram</div><a href="https://t.me/fenixlaw" style="display:block;margin-top:8px;color:#fff;font-size:18px">@fenixlaw</a></div>
+<div><div class="lab" style="font-size:11px">Почта</div><div style="margin-top:8px;color:#fff;font-size:18px">fenixlaw@bk.ru</div></div>
+<div><div class="lab" style="font-size:11px">Город</div><div style="margin-top:8px;color:#fff;font-size:18px">Астана, Казахстан</div></div>
+</div>
+</div>
+</section>
 
-            <div class="audit__process fade-in">
-                <h3 class="audit__process-title" data-i18n="audit_proc_title">Как проходит аудит</h3>
-                <div class="audit__process-steps">
-                    <div class="audit__process-step">
-                        <div class="audit__process-num">1</div>
-                        <div class="audit__process-connector"></div>
-                        <h4 class="audit__process-step-title" data-i18n="audit_proc1_title">Сбор данных</h4>
-                        <p class="audit__process-step-desc" data-i18n="audit_proc1_desc">Вводная встреча и документы</p>
-                    </div>
-                    <div class="audit__process-step">
-                        <div class="audit__process-num">2</div>
-                        <div class="audit__process-connector"></div>
-                        <h4 class="audit__process-step-title" data-i18n="audit_proc2_title">Проверка</h4>
-                        <p class="audit__process-step-desc" data-i18n="audit_proc2_desc">Юридический анализ по ключевым блокам</p>
-                    </div>
-                    <div class="audit__process-step">
-                        <div class="audit__process-num">3</div>
-                        <div class="audit__process-connector"></div>
-                        <h4 class="audit__process-step-title" data-i18n="audit_proc3_title">Выводы</h4>
-                        <p class="audit__process-step-desc" data-i18n="audit_proc3_desc">Приоритизация рисков</p>
-                    </div>
-                    <div class="audit__process-step">
-                        <div class="audit__process-num">4</div>
-                        <h4 class="audit__process-step-title" data-i18n="audit_proc4_title">Финал</h4>
-                        <p class="audit__process-step-desc" data-i18n="audit_proc4_desc">Финальная сессия и дорожная карта</p>
-                    </div>
-                </div>
-                <p class="audit__process-format" data-i18n="audit_proc_format">Формат: интервью + анализ документов + аналитический отчёт + сессия с руководством</p>
-            </div>
+<footer class="foot">
+<div class="wrap">
+<div class="cols">
+<div><a class="brand" href="index.html" style="padding:0"><img src="assets/img/logo.webp" alt="">Fenix Law</a><p style="margin:14px 0 0;font-size:14px">Юридическая архитектура для технологических компаний</p></div>
+<div><h4>Направления</h4><a href="#help">Основателям и IT-компаниям</a><a href="investors.html">Инвесторам</a><a href="government.html">Госсектору</a><a href="https://fenixsls.org">Fenix SLS</a></div>
+<div><h4>Контакты</h4><a href="https://wa.me/77005591377">+7 700 559 1377</a><a href="https://t.me/fenixlaw">Telegram @fenixlaw</a><span style="display:block;padding:3px 0;color:var(--mute)">fenixlaw@bk.ru</span></div>
+<div><h4>Соцсети</h4><a href="https://instagram.com/fenixlaw.legalstartup">Instagram</a><a href="https://t.me/fenixlaw">Telegram</a></div>
+</div>
+<div class="bottom"><span>© 2026 Fenix Law · Астана</span><span>Казахстан · МФЦА · ОАЭ · Delaware</span></div>
+</div>
+</footer>
 
-            <div class="audit__cta fade-in">
-                <a href="https://t.me/Fenixlaw" class="btn btn--primary btn--large" target="_blank" rel="noopener" data-i18n="audit_cta_btn">Обсудить аудит вашей компании</a>
-            </div>
-        </div>
-    </section>
+<style>
+.rp{padding:40px}
+.rp h4{margin:32px 0 14px;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--faint);text-transform:uppercase}
+.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.scale div{padding:12px;border-radius:12px;background:rgba(255,255,255,.03);font-size:13px;color:var(--mute)}
+.scale b{display:block;font:500 13px 'JetBrains Mono',monospace;margin-bottom:4px}
+.rtab{width:100%;border-collapse:collapse;font-size:14px}
+.rtab th{text-align:left;font:500 11px 'JetBrains Mono',monospace;color:var(--faint);padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+.rtab td{padding:12px 10px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.plan{counter-reset:p}.plan div{padding:14px 0 14px 44px;position:relative;border-bottom:1px solid var(--line);font-size:15px}
+.plan div::before{counter-increment:p;content:"0" counter(p);position:absolute;left:0;top:14px;font:500 13px 'JetBrains Mono',monospace;color:var(--acc)}
+@media(max-width:600px){.rp{padding:24px}.rtab thead{display:none}.rtab tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.rtab td{border:0;padding:2px 0}}
+</style>
+<div class="modal" id="report" role="dialog" aria-modal="true" aria-label="Пример отчета Fenix SLS">
+<div class="modal-box">
+<button class="modal-x" aria-label="Закрыть">×</button>
+<div class="rp">
+<div class="lab acc">Fenix SLS · Smart Legal Screening</div>
+<h2 style="margin-top:14px;font-size:clamp(28px,3.4vw,40px)">Пример отчета</h2>
+<p class="small" style="margin:10px 0 0">Отчет на тестовых данных: стартап с готовым продуктом, одним основателем и постоянными пользователями, без зарегистрированного юридического лица. Полный отчет занимает 13 страниц.</p>
+<h4>01 · Индекс юридической готовности</h4>
+<div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap"><span class="num" style="font-size:56px">69</span><span class="small">/ 100</span><span style="color:var(--amber)">Требует внимания</span></div>
+<p style="margin:8px 0 0;color:var(--mute);font-size:15px">Базовые элементы структуры присутствуют, но есть отдельные уязвимые зоны.</p>
+<div class="scale" style="margin-top:16px"><div><b style="color:var(--mint)">80–100</b>Хорошая готовность</div><div><b style="color:var(--amber)">60–79</b>Требует внимания</div><div><b style="color:var(--coral)">40–59</b>Существенные пробелы</div><div><b style="color:#FF7A7A">0–39</b>Критическое состояние</div></div>
+<h4>02 · Ключевые выявленные риски</h4>
+<table class="rtab"><thead><tr><th>Риск</th><th>Направление</th><th>Уровень</th><th>Приоритет</th></tr></thead><tbody>
+<tr><td>Компания не полностью понимает, куда попадают данные пользователей</td><td>Данные и ИИ</td><td style="color:var(--amber)">Высокий</td><td>В 1-ю очередь</td></tr>
+<tr><td>Пользователю не объясняется, как продукт работает с его данными</td><td>Данные и ИИ</td><td style="color:var(--amber)">Высокий</td><td>В 1-ю очередь</td></tr>
+<tr><td>Правила продукта могут не соответствовать его текущей работе</td><td>Продукт и пользователи</td><td style="color:var(--amber)">Высокий</td><td>В 1-ю очередь</td></tr>
+</tbody></table>
+<h4>03 · Что уже выстроено</h4>
+<p style="margin:0;font-size:15px"><span style="color:var(--mint)">✓</span> Полный объем прав на ключевой продукт &nbsp; <span style="color:var(--mint)">✓</span> Оформление прав на разработки основателей</p>
+<h4>04 · Единый план действий</h4>
+<div class="plan"><div>Составить карту типов данных и внешних сервисов</div><div>Завершить подготовку политики конфиденциальности</div><div>Актуализировать пользовательские условия под фактическую модель продукта</div></div>
+<p class="small" style="margin:26px 0 0">Отчет носит предварительный информационно-аналитический характер, формируется по ответам пользователя и не является юридическим заключением или due diligence.</p>
+<div class="btns" style="margin-top:24px"><a class="btn" href="https://fenixsls.org">Пройти диагностику · 19 990 ₸</a><button class="btn ghost" data-close>Закрыть</button></div>
+</div>
+</div>
+</div>
 
-    <!-- ==================== ABOUT / TRUST ==================== -->
-    <section class="about section" id="trust">
-        <div class="container">
-            <div class="about__inner">
-                <div class="about__photo fade-in">
-                    <div class="about__photo-frame">
-                        <img src="img/photo.jpg" data-i18n-alt="about_photo_alt" alt="Нариман — венчурный юрист, Fenix Law">
-                    </div>
-                    <div class="about__photo-accent"></div>
-                    <div class="about__photo-caption">
-                        <span class="about__photo-name" data-i18n="about_name">Нариман Исанов</span>
-                        <span class="about__photo-role" data-i18n="about_role">Основатель и главный партнёр Fenix Law</span>
-                    </div>
-                </div>
-                <div class="about__content fade-in">
-                    <span class="section__label" data-i18n="about_label">О практике</span>
-                    <h2 class="section__title" data-i18n="about_title">Почему мне доверяют</h2>
-                    <p class="about__text" data-i18n="about_text">
-                        Я — венчурный юрист. Работаю на стыке права, стартапов и инвестиций.
-                        Понимаю не только документы, но и природу технологического бизнеса —
-                        как устроен продукт, как принимаются решения, как работает привлечение капитала.
-                    </p>
-                    <div class="about__points">
-                        <div class="about__point">
-                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <span data-i18n="about_point1">Опыт работы с экосистемой инноваций и стартапами</span>
-                        </div>
-                        <div class="about__point">
-                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <span data-i18n="about_point2">Практика в Астана Хаб, МФЦА и трансграничных структурах</span>
-                        </div>
-                        <div class="about__point">
-                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <span data-i18n="about_point3">Помогаю выстраивать юридическую структуру, готовую к росту и инвестициям</span>
-                        </div>
-                        <div class="about__point">
-                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <span data-i18n="about_point4">Понимаю продукт, данные, команду и сделки — а не только бумаги</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Цифры -->
-            <div class="about__stats fade-in">
-                <div class="about__stat">
-                    <div class="about__stat-num">100+</div>
-                    <div class="about__stat-label" data-i18n="stat1_label">стратегических сессий</div>
-                    <div class="about__stat-sub" data-i18n="stat1_sub">СНГ · MENA · India · ЕС</div>
-                </div>
-                <div class="about__stat">
-                    <div class="about__stat-num">30+</div>
-                    <div class="about__stat-label" data-i18n="stat2_label">проектных работ</div>
-                    <div class="about__stat-sub" data-i18n="stat2_sub">структурирование · инкорп. · сделки</div>
-                </div>
-                <div class="about__stat">
-                    <div class="about__stat-num">5</div>
-                    <div class="about__stat-label" data-i18n="stat3_label">компаний на постоянном сопровождении</div>
-                    <div class="about__stat-sub" data-i18n="stat3_sub">юридическая функция целиком</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== CASES ==================== -->
-    <section class="cases section section--dark" id="cases">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="cases_label">Типовые ситуации</span>
-                <h2 class="section__title" data-i18n="cases_title">С чем ко мне приходят</h2>
-            </div>
-            <div class="cases__grid">
-                <div class="cases__card fade-in">
-                    <div class="cases__card-marker"></div>
-                    <p class="cases__card-text" data-i18n="case1">Стартап перед инвестором, но права на продукт не оформлены — непонятно, кому что принадлежит</p>
-                </div>
-                <div class="cases__card fade-in">
-                    <div class="cases__card-marker"></div>
-                    <p class="cases__card-text" data-i18n="case2">Два сооснователя делят 50/50, но нет ни соглашения, ни правил выхода, ни вестинга</p>
-                </div>
-                <div class="cases__card fade-in">
-                    <div class="cases__card-marker"></div>
-                    <p class="cases__card-text" data-i18n="case3">Технологическая компания с сильным продуктом, но слабым контуром интеллектуальной собственности</p>
-                </div>
-                <div class="cases__card fade-in">
-                    <div class="cases__card-marker"></div>
-                    <p class="cases__card-text" data-i18n="case4">Запуск второго продукта внутри действующей компании — нужна новая структура и разделение активов</p>
-                </div>
-                <div class="cases__card fade-in">
-                    <div class="cases__card-marker"></div>
-                    <p class="cases__card-text" data-i18n="case5">Выход в Астана Хаб, МФЦА или ОАЭ — нужна юрисдикционная модель и понимание последствий</p>
-                </div>
-                <div class="cases__card fade-in">
-                    <div class="cases__card-marker"></div>
-                    <p class="cases__card-text" data-i18n="case6">Платформа работает с данными пользователей, но нет политик, согласий и правовой рамки</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== TESTIMONIALS ==================== -->
-    <section class="testimonials section" id="testimonials">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="test_label">Отзывы</span>
-                <h2 class="section__title" data-i18n="test_title">Что говорят клиенты</h2>
-            </div>
-            <div class="testimonials__grid testimonials__grid--two">
-                <div class="testimonials__card fade-in">
-                    <div class="testimonials__card-quote">
-                        <svg width="32" height="24" viewBox="0 0 32 24" fill="none">
-                            <path d="M0 24V14.4C0 6.4 4.8 1.6 14.4 0l1.6 3.2C10.4 4.8 8 8 7.2 12H14v12H0zm18 0V14.4C18 6.4 22.8 1.6 32 0l.8 3.2C27.2 4.8 25.6 8 25.2 12H32v12H18z" fill="currentColor" opacity="0.08"/>
-                        </svg>
-                    </div>
-                    <p class="testimonials__card-text" data-i18n-html="test1_text">&laquo;У нас технологическая компания в сфере наружной рекламы, и мы планировали выйти на юрисдикцию Abu Dhabi Global Market. Нариман сделал нам детальный и качественный план выхода и помог с начальными шагами. Грамотный юридический советник.&raquo;</p>
-                    <div class="testimonials__card-author">
-                        <div class="testimonials__card-avatar"></div>
-                        <div>
-                            <div class="testimonials__card-name" data-i18n="test1_name">Адильбек</div>
-                            <div class="testimonials__card-role" data-i18n="test1_role">Основатель, WideLoop</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonials__card fade-in">
-                    <div class="testimonials__card-quote">
-                        <svg width="32" height="24" viewBox="0 0 32 24" fill="none">
-                            <path d="M0 24V14.4C0 6.4 4.8 1.6 14.4 0l1.6 3.2C10.4 4.8 8 8 7.2 12H14v12H0zm18 0V14.4C18 6.4 22.8 1.6 32 0l.8 3.2C27.2 4.8 25.6 8 25.2 12H32v12H18z" fill="currentColor" opacity="0.08"/>
-                        </svg>
-                    </div>
-                    <p class="testimonials__card-text" data-i18n-html="test2_text">&laquo;Я благодарна Нариману и компании Fenix Law за грамотную юридическую поддержку и помощь в выстраивании надежного внешнего контура, а именно политики конфиденциальности и условий использования. Для нас эти документы были критически важными, так как проект взаимодействует с чувствительными данными детей и подростков. Также Нариман помог нам грамотно оформить отношения с разработчиком.&raquo;</p>
-                    <div class="testimonials__card-author">
-                        <div class="testimonials__card-avatar"></div>
-                        <div>
-                            <div class="testimonials__card-name" data-i18n="test2_name">Томирис</div>
-                            <div class="testimonials__card-role" data-i18n-html="test2_role">Основатель, проект &laquo;Анама&raquo;</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonials__card fade-in">
-                    <div class="testimonials__card-quote">
-                        <svg width="32" height="24" viewBox="0 0 32 24" fill="none">
-                            <path d="M0 24V14.4C0 6.4 4.8 1.6 14.4 0l1.6 3.2C10.4 4.8 8 8 7.2 12H14v12H0zm18 0V14.4C18 6.4 22.8 1.6 32 0l.8 3.2C27.2 4.8 25.6 8 25.2 12H32v12H18z" fill="currentColor" opacity="0.08"/>
-                        </svg>
-                    </div>
-                    <p class="testimonials__card-text" data-i18n="test3_text">Отметили, что разбор дал больше практической пользы, чем крупные конференции — от выбора между ИП и ТОО до разницы между Astana Hub и МФЦА, прозрачного Cap Table и защиты интересов фаундеров при работе с инвесторами.</p>
-                    <div class="testimonials__card-author">
-                        <div class="testimonials__card-avatar"></div>
-                        <div>
-                            <div class="testimonials__card-name" data-i18n="test3_name">Ислам Бекжанов</div>
-                            <div class="testimonials__card-role">CEO, Tasker</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonials__card fade-in">
-                    <div class="testimonials__card-quote">
-                        <svg width="32" height="24" viewBox="0 0 32 24" fill="none">
-                            <path d="M0 24V14.4C0 6.4 4.8 1.6 14.4 0l1.6 3.2C10.4 4.8 8 8 7.2 12H14v12H0zm18 0V14.4C18 6.4 22.8 1.6 32 0l.8 3.2C27.2 4.8 25.6 8 25.2 12H32v12H18z" fill="currentColor" opacity="0.08"/>
-                        </svg>
-                    </div>
-                    <p class="testimonials__card-text" data-i18n="test4_text">Поблагодарили за подход — все вопросы изучаются заранее, а на сессии сразу даётся готовая структура решения, без воды и общих советов.</p>
-                    <div class="testimonials__card-author">
-                        <div class="testimonials__card-avatar"></div>
-                        <div>
-                            <div class="testimonials__card-name" data-i18n="test4_name">Аскат</div>
-                            <div class="testimonials__card-role">Finergo IT Solutions</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== FAQ ==================== -->
-    <section class="faq section section--light" id="faq">
-        <div class="container">
-            <div class="section__header fade-in">
-                <span class="section__label" data-i18n="faq_label">Частые вопросы</span>
-                <h2 class="section__title" data-i18n="faq_title">Вопросы и ответы</h2>
-            </div>
-            <div class="faq__list">
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq1_q">Что такое юридический аудит (комплексная юридическая проверка) и зачем он нужен моей компании?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq1_a">Это проверка того, насколько юридическая конструкция бизнеса — договоры, права на продукт, корпоративная структура, данные — соответствует его реальному состоянию. Бизнес часто растёт быстрее документов: продукт работает и клиенты платят, но договоры, политики и структура остались на уровне MVP. Аудит показывает, где накопились расхождения и что нужно закрыть до того, как риски ударят по деньгам или всплывут при проверке инвестора.</p>
-                    </div>
-                </div>
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq2_q">Как понять, что моей компании уже пора делать аудит?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq2_a">Несколько типичных сигналов: к вам скоро придёт инвестор или крупный клиент с due diligence; вы работаете с пользовательскими данными; разработчики и подрядчики оформлены на ГПХ без передачи прав на код; вы участник Astana Hub и пользуетесь льготами; либо бизнес давно изменился, а устав и договоры остались прежними. Если узнали себя хотя бы в одном — аудит окупается тем, что вы узнаёте проблему заранее, а не в момент сделки.</p>
-                    </div>
-                </div>
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq3_q">Что я получу по итогам аудита?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq3_a">Сводный отчёт для руководства без воды, карту рисков (критичные / высокие / средние с объяснением каждого), конкретные правки по каждому документу — что написать, что убрать, что добавить — и дорожную карту на 30–60–90 дней. Не абстрактный список замечаний, а готовый план действий.</p>
-                    </div>
-                </div>
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq4_q">Чем экспресс-проверка отличается от расширенного аудита?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq4_a">Экспресс-проверка (от 300 000 ₸) закрывает ограниченный круг вопросов — например, блок продукта: Terms, Privacy, согласия — и занимает до недели. Расширенный аудит — это все блоки: продукт, корпоративная структура, интеллектуальная собственность, команда, готовность к росту, плюс для участников Astana Hub отдельный модуль соответствия. Формат подбираем под вашу ситуацию.</p>
-                    </div>
-                </div>
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq5_q">Зачем технологической компании открывать компанию в МФЦА?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq5_a">МФЦА даёт юрисдикцию английского общего права — понятную для международных инвесторов корпоративную оболочку. Это нужно, когда вы готовитесь к раунду (под SAFE, акционерное соглашение, вход инвестора), когда хотите закрепить доли и вестинг между несколькими фаундерами, или когда нужно разделить владение, IP и операционную компанию при работе с зарубежными клиентами. Сопровождаю регистрацию Private Company под ключ.</p>
-                    </div>
-                </div>
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq6_q">Что даёт компании статус участника Astana Hub?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq6_a">Главное — налоговые льготы (по КПН, НДС и другим) и доступ к экосистеме. Но льготы зависят от того, как описана ваша деятельность в договорах, актах и бизнес-плане, и насколько она соответствует приоритетным видам деятельности. Разрыв между бумагой и реальной выручкой — прямой риск потери льгот. Поэтому я начинаю не с подачи заявки, а с разбора модели деятельности, и сопровождаю вход так, чтобы вы заходили с юридически выверенной структурой.</p>
-                    </div>
-                </div>
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq7_q">Вы работаете только со стартапами?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq7_a">Нет. Основной фокус — действующие технологические компании: платформы, маркетплейсы, финтех, SaaS, продукты на данных и ИИ. Им нужны аудит, структурирование сделок, юрисдикции, защита IP. Для стартапов на ранней стадии есть отдельный формат — стратегическая сессия, доступная по цене.</p>
-                    </div>
-                </div>
-                <div class="faq__item fade-in">
-                    <button class="faq__question">
-                        <span data-i18n="faq8_q">Как строится работа и с чего начать?</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </button>
-                    <div class="faq__answer">
-                        <p data-i18n="faq8_a">Обычно с короткого разговора в Telegram, чтобы понять вашу ситуацию. Дальше — сбор документов, анализ, и на выходе конкретный результат: карта рисков и план. Работаю в формате «риск → решение → действие», без лекций. Чтобы начать — просто напишите в Telegram.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== FINAL CTA ==================== -->
-    <section class="cta section" id="contact">
-        <div class="container">
-            <div class="cta__inner fade-in">
-                <div class="cta__content">
-                    <h2 class="cta__title" data-i18n="cta_title">Если вам нужен не общий совет, а трезвый разбор вашей ситуации</h2>
-                    <p class="cta__subtitle" data-i18n="cta_subtitle">Давайте обсудим ваш проект</p>
-
-                    <form class="cta__form" id="contactForm">
-                        <div class="cta__form-row">
-                            <input type="text" name="name" data-i18n-placeholder="cta_placeholder_name" placeholder="Ваше имя" required class="cta__input">
-                            <input type="text" name="contact" data-i18n-placeholder="cta_placeholder_contact" placeholder="Телеграм, телефон или почта" required class="cta__input">
-                        </div>
-                        <textarea name="message" data-i18n-placeholder="cta_placeholder_msg" placeholder="Коротко опишите ваш проект или ситуацию" rows="3" class="cta__textarea"></textarea>
-                        <button type="submit" class="btn btn--primary btn--large btn--full" data-i18n="cta_btn">Записаться на консультацию</button>
-                    </form>
-
-                    <div class="cta__divider">
-                        <span data-i18n="cta_divider">или напишите напрямую</span>
-                    </div>
-
-                    <div class="cta__socials">
-                        <a href="https://t.me/Fenixlaw" class="cta__social" target="_blank" rel="noopener">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .126 4.178l3.447 1.149 1.598 5.143a1.5 1.5 0 0 0 2.524.564l2.294-2.294 4.038 3.03a2.25 2.25 0 0 0 3.503-1.242l3.75-16.5a2.25 2.25 0 0 0-2.758-2.743z" fill="currentColor"/>
-                            </svg>
-                            <span data-i18n="cta_tg">Телеграм</span>
-                        </a>
-                        <a href="https://www.instagram.com/fenixlaw.legalstartup?igsh=MWZ6b3gwczRzMGJjdA%3D%3D&utm_source=qr" class="cta__social" target="_blank" rel="noopener">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
-                                <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/>
-                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
-                            </svg>
-                            <span data-i18n="cta_ig">Инстаграм</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="footer">
-        <div class="container footer__inner">
-            <div class="footer__logo">
-                <img src="img/logo-light.png" alt="Fenix Law" class="footer__logo-img">
-            </div>
-            <div class="footer__text">
-                <p data-i18n="footer_p1">&copy; 2025 Fenix Law. Бутиковая юридическая практика.</p>
-                <p data-i18n="footer_p2">Юридическая архитектура для стартапов и технологических компаний.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/main.js"></script>
-    <script>
-        // Загружаем Google Fonts после рендера страницы
-        window.addEventListener('load', function() {
-            var link = document.createElement('link');
-            link.rel = 'stylesheet';
-            link.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap';
-            document.head.appendChild(link);
-        });
-    </script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

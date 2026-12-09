@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fenix Law · инвесторам</title>
+<meta name="claude:search" content="Страница Fenix Law для инвесторов: due diligence технологических компаний перед инвестицией и сопровождение сделки. Темная страница с янтарным акцентом, интерактивной схемой структуры сделки, шагами проверки, системой Fenix DD, маршрутами рисков и ценами.">
+<meta name="description" content="Due diligence (проверка компании) перед инвестицией за 7–10 рабочих дней по стандарту Fenix DD. Маршрут каждого риска в условия сделки, сопровождение до закрытия. От 600 000 ₸ за компанию.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="inv">
+
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/logo.webp" alt="">Fenix Law <small>ИНВЕСТОРАМ</small></a>
+<nav class="links" aria-label="Разделы">
+<a href="#check">Что проверяем</a>
+<a href="#dd">Fenix DD</a>
+<a href="#steps">Этапы</a>
+<a href="#report">Отчет</a>
+<a href="#deal">Сделка</a>
+<a href="#price">Стоимость</a>
+<a href="index.html">Главная</a>
+</nav>
+<a class="btn" href="https://t.me/fenixlaw">Заказать проверку</a>
+<button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+</div>
+</header>
+
+<style>
+.ihero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.ihero canvas{position:absolute;inset:0;width:100%;height:100%}
+.lvl{width:100%;max-width:460px;min-height:44px;text-align:left;padding:16px 20px;border-radius:14px;border:1px solid var(--line2);background:rgba(10,15,28,.92);display:flex;justify-content:space-between;gap:12px;align-items:center;transition:border-color .25s,background .25s}
+.lvl:hover{border-color:var(--acc)}
+.lvl[aria-pressed=true]{border-color:var(--acc);background:rgba(255,201,122,.08)}
+.lvl small{display:block;font:500 10px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--dim)}
+.lvl b{display:block;margin-top:4px;font-weight:400;font-size:17px;color:#fff}
+.lvl em{font:500 11px 'JetBrains Mono',monospace;color:var(--acc);font-style:normal}
+.link{display:block;width:2px;height:26px;margin:0 auto;background-image:repeating-linear-gradient(180deg,var(--acc) 0 6px,transparent 6px 14px);background-size:2px 40px;animation:vflow 1.2s linear infinite}
+@keyframes vflow{from{background-position:0 0}to{background-position:0 40px}}
+</style>
+<section class="ihero">
+<canvas class="dotfield" aria-hidden="true"></canvas>
+<div class="wrap" style="position:relative;padding-top:48px;pointer-events:none"><nav class="tabs" aria-label="Кто вы" style="margin-bottom:40px"><a class="tab" href="index.html">Я основатель или IT-компания</a><span class="tab on" aria-current="page">Я инвестор</span><a class="tab" href="government.html">Я госорган или ассоциация</a></nav></div>
+<div class="wrap row" style="position:relative;padding-bottom:88px;align-items:center;pointer-events:none">
+<div style="flex:1 1 520px;pointer-events:auto">
+<div class="lab acc">Fenix Law · юридическая проверка перед сделкой</div>
+<h1 style="margin-top:22px">Знайте, во что инвестируете, <span class="it">до перечисления денег</span></h1>
+<p class="lead">Проводим due diligence (проверку компании) перед инвестицией, переводим каждый риск в условие сделки и сопровождаем сделку до закрытия. Можно заказать только проверку или весь путь.</p>
+<div class="btns" style="margin-top:34px"><a class="btn" href="https://t.me/fenixlaw">Обсудить проверку</a><a class="btn ghost" href="https://t.me/fenixlaw">Уточнить детали</a></div>
+</div>
+<div id="check" style="flex:1 1 480px;pointer-events:auto">
+<div class="lab" style="font-size:11px">Нажмите на уровень структуры</div>
+<div id="levels" style="margin-top:14px;display:flex;flex-direction:column;align-items:center">
+<button class="lvl" aria-pressed="false" data-t="Инвестор" data-c="Какую долю и какие права вы получаете, условия входа, корпоративные одобрения и заверения в документах сделки."><span><small>ФОНД · АНГЕЛ · БИЗНЕС</small><b>Инвестор</b></span><em>СДЕЛКА</em></button><span class="link"></span>
+<button class="lvl" aria-pressed="false" data-t="Холдинговая компания" data-c="Устав и органы управления, капитал, доли основателей и опционы, соглашения участников, контроль над операционной компанией."><span><small>МФЦА · РК</small><b>Холдинговая компания</b></span><em>100%</em></button><span class="link"></span>
+<button class="lvl" aria-pressed="false" data-t="Операционная компания" data-c="Команда и договоры с подрядчиками, существенные договоры, персональные данные, лицензии, споры и комплаенс."><span><small>СТРАНА ПРИСУТСТВИЯ</small><b>Операционная компания</b></span><em>100%</em></button><span class="link"></span>
+<button class="lvl" aria-pressed="false" data-t="Код, бренд и права" data-c="Кто создавал код, переданы ли исключительные права, на кого оформлены товарный знак и домены."><span><small>ПРОДУКТ</small><b>Код, бренд и права</b></span><em>IP</em></button>
+</div>
+<div class="card" style="margin-top:18px;padding:22px 24px;background:rgba(255,201,122,.06);border-color:rgba(255,201,122,.25)"><div class="lab acc" style="font-size:11px">Что проверяем · <span id="lvl-title"></span></div><p id="lvl-text" style="margin:10px 0 0;font-size:15px"></p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="head rv"><div class="lab">Для кого</div><h2>Три типа инвесторов, <span class="it">одна задача</span></h2></div>
+<div class="grid g3">
+<div class="card spot hov rv"><div class="mono small" style="color:var(--acc)">Фонд</div><h3 style="margin-top:12px">Венчурный фонд</h3><div class="lab" style="font-size:11px;margin-top:18px">Задача</div><p style="margin:6px 0 0;font-size:15px;color:var(--mute)">Единый формат проверки для комитета и несколько компаний одновременно.</p><div class="lab" style="font-size:11px;margin-top:16px">Что получает</div><p style="margin:6px 0 0;font-size:15px">Отчеты в одном стандарте, параллельная проверка, пакетные условия от трех компаний.</p></div>
+<div class="card spot hov rv"><div class="mono small" style="color:var(--acc)">Ангел</div><h3 style="margin-top:12px">Бизнес-ангел</h3><div class="lab" style="font-size:11px;margin-top:18px">Задача</div><p style="margin:6px 0 0;font-size:15px;color:var(--mute)">Нет своей юридической команды, а в компанию вкладываются личные деньги.</p><div class="lab" style="font-size:11px;margin-top:16px">Что получает</div><p style="margin:6px 0 0;font-size:15px">Понятную рекомендацию: инвестировать, инвестировать при условиях или не инвестировать.</p></div>
+<div class="card spot hov rv"><div class="mono small" style="color:var(--acc)">Бизнес</div><h3 style="margin-top:12px">Традиционный инвестор</h3><div class="lab" style="font-size:11px;margin-top:18px">Задача</div><p style="margin:6px 0 0;font-size:15px;color:var(--mute)">Хорошо понимает бизнес, но не специфические риски технологических компаний.</p><div class="lab" style="font-size:11px;margin-top:16px">Что получает</div><p style="margin:6px 0 0;font-size:15px">Риски кода, команды и данных, объясненные на языке сделки.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;position:relative}
+.pipe::before{content:"";position:absolute;left:12.5%;right:12.5%;top:27px;height:2px;background-image:repeating-linear-gradient(90deg,var(--acc) 0 8px,transparent 8px 18px);background-size:36px 2px;animation:flow 1.4s linear infinite;opacity:.7}
+.pipe div{text-align:center;position:relative;padding:0 8px}
+.pipe i{display:flex;width:56px;height:56px;margin:0 auto;border-radius:50%;border:1px solid var(--acc);background:#0A0F1C;align-items:center;justify-content:center;font:500 13px 'JetBrains Mono',monospace;color:var(--acc);font-style:normal}
+.pipe div:last-child i{background:var(--acc);color:#070B14}
+.pipe b{display:block;margin-top:14px;font-weight:400;color:#fff;font-size:17px}
+.pipe span{display:block;margin-top:6px;font-size:13px;color:var(--dim)}
+.gain{padding:30px;border-radius:22px;border:1px solid var(--line2);background:#070B14}
+.gain ul{margin:18px 0 0;padding:0;list-style:none}
+.gain li{padding:12px 0 12px 26px;border-top:1px solid var(--line);font-size:15px;position:relative}
+.gain li::before{content:"";position:absolute;left:0;top:20px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+@media(max-width:640px){.pipe{grid-template-columns:1fr 1fr;gap:28px 0}.pipe::before{display:none}}
+</style>
+<section class="band alt" id="dd">
+<div class="wrap">
+<div class="row" style="align-items:flex-end">
+<div style="flex:1 1 520px" class="rv"><div class="lab acc">Fenix DD · наша система проверки</div><h2 style="margin-top:20px">Due diligence быстрее <span class="it">и точнее</span></h2></div>
+<p class="sub rv" style="flex:1 1 400px;margin:0">Fenix DD это наша собственная методология и система для проверки компаний перед инвестицией. Она стандартизирует анализ документов, сверку данных и оценку рисков, поэтому проверка занимает 7–10 рабочих дней, а выводы опираются на подтвержденные факты.</p>
+</div>
+<div class="pipe rv">
+<div><i>01</i><b>Документы</b><span>единый запрос по 9 направлениям</span></div>
+<div><i>02</i><b>Сверка данных</b><span>документы, реестры, ответы основателей</span></div>
+<div><i>03</i><b>Риски</b><span>уровень R1–R4 и маршрут</span></div>
+<div><i>04</i><b>Решение</b><span>рекомендация инвестору</span></div>
+</div>
+<div class="grid g2" style="margin-top:56px">
+<div class="gain rv"><div class="lab acc">Быстрее</div><h3 style="margin-top:12px">Проверка за 7–10 рабочих дней</h3><ul><li>Единый перечень вопросов и запрос документов с первого дня, без долгой переписки</li><li>Готовая методология по девяти направлениям, ничего не изобретаем заново под каждую компанию</li><li>Отчет собирается в одном стандарте, комитет читает его без доработки</li><li>Несколько компаний фонда можно проверять параллельно</li></ul></div>
+<div class="gain rv"><div class="lab acc">Точнее</div><h3 style="margin-top:12px">Выводы на подтвержденных фактах</h3><ul><li>Каждый существенный факт подтверждаем документом или реестром</li><li>Сверка данных между документами, реестрами и ответами основателей показывает расхождения</li><li>Каждый риск получает уровень и маршрут в условия сделки</li><li>Одни критерии для всех компаний, их можно сравнивать между собой</li></ul></div>
+</div>
+<p class="small rv" style="margin:28px 0 0;display:flex;gap:12px;align-items:center"><span style="width:28px;height:1px;background:var(--acc);display:inline-block;flex:none"></span>Система ускоряет и стандартизирует работу. Оценка и ответственность за итоговое заключение остаются за юристом.</p>
+</div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-top:44px}
+.step{padding:22px;border-radius:16px;border:1px solid var(--line);transition:border-color .4s,background .4s}
+.step .mono{display:flex;justify-content:space-between;font-size:11px;color:var(--faint);transition:color .4s}
+.step.on{border-color:var(--acc);background:rgba(255,201,122,.08)}
+.step.on .mono,.step.done .mono{color:var(--acc)}
+.step b{display:block;margin-top:14px;font-weight:400;font-size:19px;color:#fff}
+.step span.d{display:block;margin-top:6px;font-size:13px;color:var(--dim)}
+.dirs{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.dirs span{padding:10px 16px;border-radius:999px;border:1px solid var(--line2);font-size:14px}
+.dirs em{font:500 11px 'JetBrains Mono',monospace;color:var(--acc);margin-right:8px;font-style:normal}
+</style>
+<section class="band" id="steps">
+<div class="wrap">
+<div class="rv"><div class="lab">Этапы due diligence (проверки компании)</div><h2 style="margin-top:20px">Шесть шагов проверки, <span class="it">7–10 рабочих дней</span></h2>
+<p class="sub">Проверяем компанию на двух уровнях, холдинг и операционная компания, по девяти направлениям. Каждый существенный факт подтверждаем документом или реестром.</p></div>
+<div class="steps rv" id="dd-steps">
+<div class="step on"><div class="mono"><span>ШАГ 01</span><span>Д0</span></div><b>Анкета</b><span class="d">Анкета и запрос документов</span></div>
+<div class="step"><div class="mono"><span>ШАГ 02</span><span>Д1</span></div><b>Реестры</b><span class="d">Открытые реестры и выписки</span></div>
+<div class="step"><div class="mono"><span>ШАГ 03</span><span>Д2–4</span></div><b>Документы</b><span class="d">Документы компании</span></div>
+<div class="step"><div class="mono"><span>ШАГ 04</span><span>Д5–7</span></div><b>Анализ</b><span class="d">Юридическая квалификация</span></div>
+<div class="step"><div class="mono"><span>ШАГ 05</span><span>Д8</span></div><b>Вопросы</b><span class="d">Уточнения у основателей</span></div>
+<div class="step"><div class="mono"><span>ШАГ 06</span><span>Д9–10</span></div><b>Отчет</b><span class="d">Рекомендация инвестору</span></div>
+</div>
+<div class="dirs rv"><span><em>01</em>Корпоративная структура</span><span><em>02</em>Основатели и капитал</span><span><em>03</em>Интеллектуальная собственность</span><span><em>04</em>Команда</span><span><em>05</em>Существенные договоры</span><span><em>06</em>Данные</span><span><em>07</em>Регуляторный профиль</span><span><em>08</em>Споры</span><span><em>09</em>Комплаенс</span></div>
+</div>
+</section>
+
+<style>
+.route{display:flex;gap:16px;padding:16px 18px;border-radius:14px;font-size:15px;margin-top:10px}
+.find{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px 20px;margin-top:24px;font-size:15px}
+.find .k{font:500 11px 'JetBrains Mono',monospace;color:var(--faint);padding-top:4px}
+@media(max-width:520px){.find{grid-template-columns:1fr;gap:4px}.find .k{margin-top:10px}}
+</style>
+<section class="band alt" id="report">
+<div class="wrap row">
+<div style="flex:1 1 400px" class="rv">
+<div class="lab">Отчет</div>
+<h2 style="margin-top:20px">Каждый риск <span class="it">получает маршрут</span></h2>
+<div style="margin-top:32px">
+<div class="route" style="background:rgba(255,157,122,.08)"><span class="mono" style="color:var(--coral)">R1</span><span><span style="color:#fff">Критический.</span> Пересмотр структуры сделки или отказ</span></div>
+<div class="route" style="background:rgba(255,201,122,.08)"><span class="mono" style="color:var(--amber)">R2</span><span><span style="color:#fff">Высокий.</span> Устранить до перечисления средств</span></div>
+<div class="route" style="background:rgba(143,176,255,.08)"><span class="mono" style="color:#8FB0FF">R3</span><span><span style="color:#fff">Средний.</span> Защитить заверениями в документах сделки</span></div>
+<div class="route" style="background:rgba(159,216,196,.08)"><span class="mono" style="color:var(--mint)">R4</span><span><span style="color:#fff">Низкий.</span> Устранить после закрытия в согласованный срок</span></div>
+</div>
+</div>
+<div style="flex:1.2 1 520px" class="card rv">
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span class="mono small">ВЫВОД 03-02 · IP</span><span class="mono" style="font-size:12px;padding:5px 10px;border-radius:999px;background:var(--amber);color:#070B14">R2 · ВЫСОКИЙ</span></div>
+<div class="find">
+<span class="k">ФАКТ</span><span style="color:#fff">Ключевой модуль продукта создан внешним разработчиком до регистрации компании</span>
+<span class="k">ИСТОЧНИК</span><span style="color:var(--mute)">Договор подряда, выписка из реестра, ответ основателя</span>
+<span class="k">ПРОБЕЛ</span><span style="color:var(--mute)">Договор о передаче исключительных прав не представлен</span>
+<span class="k">ВЛИЯНИЕ</span><span style="color:var(--mute)">Компании не полностью принадлежит ключевой актив</span>
+<span class="k">ДЕЙСТВИЕ</span><span style="color:#fff">Подписать договор о передаче исключительных прав до закрытия</span>
+<span class="k" style="color:var(--acc)">МАРШРУТ</span><span style="color:var(--acc)">Условие до перечисления средств</span>
+</div>
+<p class="small" style="margin:22px 0 0;color:var(--faint)">Так выглядит каждый вывод в отчете</p>
+</div>
+</div>
+</section>
+
+<style>
+.deal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));border-top:1px solid rgba(255,201,122,.35);margin-top:44px}
+.deal div{padding:22px 18px 0 0}
+.deal b{display:block;margin-top:10px;font-weight:400;font-size:18px;color:#fff}
+</style>
+<section class="band" id="deal">
+<div class="wrap">
+<h2 class="rv">Проверка показывает, что не так. <span class="it">Сделка фиксирует, что должно произойти</span></h2>
+<div class="deal rv">
+<div><span class="lab" style="font-size:11px">Из проверки</span><b>Выводы отчета</b></div>
+<div><span class="lab" style="font-size:11px">Этап 2</span><b>План устранения</b></div>
+<div><span class="lab" style="font-size:11px">Этап 2</span><b>Корпоративные одобрения</b></div>
+<div><span class="lab" style="font-size:11px">Этап 2</span><b>Документы сделки</b></div>
+<div><span class="lab" style="font-size:11px">Этап 2</span><b>Подписание</b></div>
+<div><span class="lab acc" style="font-size:11px">Закрытие</span><b style="color:var(--acc)">Перечисление средств</b></div>
+</div>
+<p class="mono small rv" style="margin-top:32px;letter-spacing:.06em">SAFE · КОНВЕРТИРУЕМЫЙ ЗАЕМ · ПОКУПКА ДОЛИ · ИНВЕСТИЦИОННОЕ СОГЛАШЕНИЕ · МФЦА И РК</p>
+<div class="card rv" style="margin-top:52px;border-style:dashed;border-color:rgba(143,176,255,.45);display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center">
+<div style="flex:1 1 520px"><div class="lab" style="color:#8FB0FF">Бонус для фондов</div><h3 style="margin-top:10px">10 стартапов вашей воронки бесплатно проходят Fenix SLS</h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">Юридические проблемы видны до переговоров, а полную проверку вы заказываете только для тех, кто дошел до сделки. Результаты передаются с согласия компании.</p></div>
+<span class="small">при первой заказанной полной проверке</span>
+</div>
+</div>
+</section>
+
+<section class="band alt dots" id="price">
+<div class="wrap">
+<div class="grid g3">
+<div class="card rv" style="border-color:rgba(255,201,122,.45)"><div class="lab acc" style="font-size:11px">Due diligence</div><div class="num" style="margin-top:14px">от 600 000 ₸</div><p style="margin:10px 0 0;font-size:15px;color:var(--mute)">за компанию · 7–10 рабочих дней</p></div>
+<div class="card rv"><div class="lab" style="font-size:11px">Сопровождение сделки</div><div class="num" style="margin-top:14px">по запросу</div><p style="margin:10px 0 0;font-size:15px;color:var(--mute)">после деталей сделки</p></div>
+<div class="card rv"><div class="lab" style="font-size:11px">Для фондов</div><div class="num" style="margin-top:14px">пакет</div><p style="margin:10px 0 0;font-size:15px;color:var(--mute)">особые условия от трех компаний</p></div>
+</div>
+<div class="row rv" style="margin-top:64px;align-items:center;justify-content:space-between;gap:32px">
+<h2 style="flex:1 1 600px;font-size:clamp(28px,3.6vw,46px)">Пришлите название компании и параметры сделки. <span class="it">Стоимость назовем за один рабочий день</span></h2>
+<div class="btns"><a class="btn" href="https://t.me/fenixlaw">Написать в Telegram</a><a class="btn ghost" href="https://wa.me/77005591377">+7 700 559 1377</a></div>
+</div>
+</div>
+</section>
+
+<footer class="foot">
+<div class="wrap">
+<div class="cols">
+<div><a class="brand" href="index.html" style="padding:0"><img src="assets/img/logo.webp" alt="">Fenix Law</a><p style="margin:14px 0 0;font-size:14px">Юридическая архитектура для технологических компаний</p></div>
+<div><h4>Направления</h4><a href="index.html">Основателям и IT-компаниям</a><a href="investors.html">Инвесторам</a><a href="government.html">Госсектору</a><a href="https://fenixsls.org">Fenix SLS</a></div>
+<div><h4>Контакты</h4><a href="https://wa.me/77005591377">+7 700 559 1377</a><a href="https://t.me/fenixlaw">Telegram @fenixlaw</a><span style="display:block;padding:3px 0;color:var(--mute)">fenixlaw@bk.ru</span></div>
+<div><h4>Соцсети</h4><a href="https://instagram.com/fenixlaw.legalstartup">Instagram</a><a href="https://t.me/fenixlaw">Telegram</a></div>
+</div>
+<div class="bottom"><span>© 2026 Fenix Law · Fenix DD</span><span>Казахстан · МФЦА · ОАЭ · Delaware</span></div>
+</div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
