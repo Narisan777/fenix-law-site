@@ -1,6 +1,7 @@
 {
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const EN = document.documentElement.lang === 'en';
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* mobile menu */
@@ -106,7 +107,7 @@ if (chk) {
     const k = c / boxes.length; arc.style.strokeDasharray = (L * k).toFixed(1) + ' ' + L;
     const col = c >= 3 ? 'var(--coral)' : c > 0 ? 'var(--amber)' : 'var(--mint)'; arc.style.stroke = col; card.style.borderColor = col;
     needle.style.transform = 'rotate(' + (-90 + 180 * k) + 'deg)';
-    msg.textContent = c === 0 ? 'Отлично, если это правда. Диагностика подтвердит, что фундамент в порядке.' : c < 3 ? 'Есть вопросы, которые лучше закрыть до раунда или крупного контракта.' : 'Стоит проверить компанию в ближайшее время. Начните с диагностики.';
+    msg.textContent = EN ? (c === 0 ? 'Great, if that is true. The check will confirm your foundation is solid.' : c < 3 ? 'There are issues worth closing before a round or a major contract.' : 'Worth checking your company soon. Start with the online check.') : (c === 0 ? 'Отлично, если это правда. Диагностика подтвердит, что фундамент в порядке.' : c < 3 ? 'Есть вопросы, которые лучше закрыть до раунда или крупного контракта.' : 'Стоит проверить компанию в ближайшее время. Начните с диагностики.');
   };
   boxes.forEach((b) => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); upd(); }));
   upd();
@@ -120,7 +121,7 @@ if (xr) {
     view = v; xr.dataset.view = v;
     $$('[data-xv]', xr).forEach((b) => b.setAttribute('aria-selected', b.dataset.xv === v));
     $$('.xnode', xr).forEach((nd) => { $('.xn', nd).textContent = v === 'i' ? nd.dataset.i : nd.dataset.f; });
-    $('#x-sum').textContent = v === 'i' ? '6 из 6 зон требуют работы до сделки' : 'Все выглядит готовым к росту';
+    $('#x-sum').textContent = v === 'i' ? (EN ? '6 of 6 areas need work before the deal' : '6 из 6 зон требуют работы до сделки') : (EN ? 'Everything looks ready to grow' : 'Все выглядит готовым к росту');
   };
   $$('[data-xv]', xr).forEach((b) => b.addEventListener('click', () => { auto = false; setV(b.dataset.xv); }));
   setV('f');
@@ -153,7 +154,14 @@ if (steps && !reduce) {
 /* ---------- government ---------- */
 const tr = $('#track');
 if (tr) {
-  const D = [
+  const D = EN ? [
+    ['We define the problem and the regulatory goal, and identify which acts and authorities the initiative affects.', 'A problem statement, goals and the list of stakeholder authorities.'],
+    ['We analyse current regulation, enforcement practice and international experience, and prepare a concept.', 'An analytical note and the concept of the draft law.'],
+    ['We draft the amendments, a comparison table and an explanatory note.', 'A draft law package ready for approvals.'],
+    ['We support approvals with government bodies, prepare responses to comments and revise the draft.', 'An approved draft and a consolidated table of comments.'],
+    ['We support the review and prepare materials and positions for discussions.', 'A draft that has passed review.'],
+    ['We take the initiative through to signing and help prepare for its implementation.', 'An adopted law and a plan of next steps.']
+  ] : [
     ['Формулируем проблему и цель регулирования, определяем, какие акты и органы затрагивает инициатива.', 'Описание проблемы, цели и круга заинтересованных органов.'],
     ['Анализируем действующее регулирование, практику применения и зарубежный опыт, готовим концепцию.', 'Аналитическая записка и концепция законопроекта.'],
     ['Готовим текст изменений и дополнений, сравнительную таблицу и пояснительную записку.', 'Пакет законопроекта, готовый к согласованию.'],
