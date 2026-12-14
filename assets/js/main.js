@@ -38,9 +38,9 @@ $$('.spot').forEach((c) => c.addEventListener('pointermove', (e) => {
 }));
 
 /* accordion */
-$$('.acc-item > button').forEach((b) => b.addEventListener('click', () => {
-  const it = b.parentElement; const open = !it.classList.contains('open');
-  $$('.acc-item', it.parentElement).forEach((x) => { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); });
+$$('.acc-item .acc-q').forEach((b) => b.addEventListener('click', () => {
+  const it = b.closest('.acc-item'); const open = !it.classList.contains('open');
+  $$('.acc-item', it.parentElement).forEach((x) => { x.classList.remove('open'); x.querySelector('.acc-q').setAttribute('aria-expanded', 'false'); });
   if (open) { it.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
 }));
 

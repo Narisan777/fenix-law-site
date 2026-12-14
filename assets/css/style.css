@@ -91,9 +91,10 @@ a.card:hover,.card.hov:hover{border-color:color-mix(in srgb,var(--acc) 55%,trans
 
 /* accordion */
 .acc-item{border-bottom:1px solid var(--line)}
-.acc-item>button{width:100%;background:none;border:0;text-align:left;padding:24px 0;display:flex;justify-content:space-between;gap:20px;font-size:19px;color:#fff;min-height:44px}
-.acc-item>button span{color:var(--acc);font-size:22px;transition:transform .3s;flex:none}
-.acc-item.open>button span{transform:rotate(45deg)}
+.acc-h{margin:0;font:inherit;color:inherit}
+.acc-item .acc-q{width:100%;background:none;border:0;text-align:left;padding:24px 0;display:flex;justify-content:space-between;gap:20px;font-size:19px;color:#fff;min-height:44px}
+.acc-q span{color:var(--acc);font-size:22px;transition:transform .3s;flex:none}
+.acc-item.open .acc-q span{transform:rotate(45deg)}
 .acc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
 .acc-item.open .acc-body{grid-template-rows:1fr}
 .acc-body>div{overflow:hidden}
@@ -116,7 +117,7 @@ a.card:hover,.card.hov:hover{border-color:color-mix(in srgb,var(--acc) 55%,trans
 /* footer */
 .foot{border-top:1px solid var(--line);padding:56px 0 36px;font-size:15px;color:var(--dim)}
 .foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:32px}
-.foot h4{margin:0 0 12px;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--faint);text-transform:uppercase}
+.foot .fh{margin:0 0 12px;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--faint);text-transform:uppercase}
 .foot a{color:var(--mute);display:block;padding:3px 0}.foot a:hover{color:#fff}
 .foot .bottom{margin-top:44px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:12px 'JetBrains Mono',monospace;color:var(--faint)}
 

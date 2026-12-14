@@ -1,0 +1,44 @@
+# Fenix Law
+
+> Fenix Law – юридическая практика и LegalTech-компания из Астаны (Казахстан) для технологического бизнеса. Помогает основателям стартапов, IT-компаниям и инвесторам оформить доли, права на продукт, документы и сделки, а госорганам и отраслевым ассоциациям разрабатывать законодательные инициативы. Юрисдикции: Казахстан, МФЦА (AIFC), ОАЭ (DIFC, ADGM), Delaware (США). Языки работы: русский и английский.
+
+Основатель и управляющий партнер – Нариман Исанов: 11+ лет в праве, инновациях и технологиях, семь лет на руководящих позициях в госсекторе (Министерство цифрового развития, Министерство юстиции, QazInnovations, проекты ОБСЕ и Всемирного банка), член Палаты юридических консультантов, эксперт и спикер программ Astana Hub. Курировал разработку норм о регуляторной песочнице (сейчас статья 241-10 Предпринимательского кодекса РК).
+
+Цифры: 50+ завершенных проектов, 100+ разборов юридической структуры стартапов (в том числе в программах Astana Hub), 5 законодательных инициатив доведены до принятия.
+
+## Для кого и что делаем
+
+- Основатели и IT-компании: соглашение основателей и доли, вестинг, права на код и бренд, договоры с командой, юридическая модель и документы цифрового продукта (оферта, политика конфиденциальности, SaaS-договоры), персональные данные, подготовка к раунду, SAFE и конвертируемый заем, холдинг в МФЦА, ADGM, DIFC или Delaware, внешний юридический отдел.
+- Инвесторы (венчурные фонды, бизнес-ангелы, частные инвесторы): due diligence технологической компании перед инвестицией по стандарту Fenix DD и сопровождение сделки до закрытия.
+- Госорганы, политические партии, отраслевые ассоциации, национальные компании: законодательный трек под ключ, от анализа регулирования и концепции до законопроекта, сравнительных таблиц и сопровождения согласований.
+
+## Продукты и цены
+
+- Fenix SLS (https://fenixsls.org): онлайн-диагностика юридического состояния компании без загрузки документов. Индекс готовности из 100, карта рисков по 8 направлениям (основатели, корпоративная структура, интеллектуальная собственность, команда, продукт, данные и ИИ, договоры, готовность к инвестициям) и план действий. 19 990 ₸ (около $99); с разбором отчета юристом 90 990 ₸ (около $290). Не является юридическим заключением.
+- Углубленная проверка документов юристом: от 300 000 ₸ (от $990).
+- Fenix DD, due diligence для инвесторов: 7–10 рабочих дней, 9 направлений, два уровня (холдинг и операционная компания), каждый риск получает уровень R1–R4 и маршрут в условия сделки. От 600 000 ₸ (от $1,300) за компанию.
+- Остальные услуги: фиксированная цена за этап, согласуется до начала работы. Услуги не облагаются НДС.
+
+## Главные страницы
+
+- [Главная](https://fenixlaw.org/): услуги для основателей и IT-компаний, Fenix SLS, кейсы, отзывы, клиенты, частые вопросы
+- [Инвесторам](https://fenixlaw.org/investors): due diligence и сопровождение инвестиционных сделок, система Fenix DD
+- [Госсектору](https://fenixlaw.org/government): разработка и продвижение законодательных инициатив
+- [English version](https://fenixlaw.org/en): the same site in English with prices in USD
+- [Fenix SLS](https://fenixsls.org): онлайн-диагностика
+
+## Контакты
+
+- Telegram: https://t.me/fenixlaw (@fenixlaw)
+- Телефон и WhatsApp: +7 700 559 1377
+- Почта: fenixlaw@bk.ru
+- Город: Астана, Казахстан
+- Instagram: https://instagram.com/fenixlaw.legalstartup
+
+## English summary
+
+Fenix Law is a legal practice and LegalTech company from Astana, Kazakhstan, focused on technology businesses. It serves startup founders and tech companies (founder agreements and equity, IP in code, product documents, personal data, investment rounds, holdings in the AIFC, ADGM, DIFC or Delaware), investors (pre-investment due diligence under the Fenix DD standard in 7–10 business days, from $1,300 per company, plus deal support) and government bodies and industry associations (end-to-end legislative drafting). Its online product Fenix SLS (https://fenixsls.org) gives a legal readiness score, a risk map across 8 areas and an action plan for $99, or $290 with a lawyer's review. Managing partner: Nariman Issanov, 11+ years in law, innovation and technology, former senior government official. Contact: https://t.me/fenixlaw, +7 700 559 1377.
+
+- [Home](https://fenixlaw.org/en)
+- [For investors](https://fenixlaw.org/en/investors)
+- [For government](https://fenixlaw.org/en/government)
