@@ -175,4 +175,40 @@ if (tr) {
   set(0);
   if (!reduce) setInterval(() => { if (auto) set((cur + 1) % bs.length); }, 3600);
 }
+
+/* ---------- PO1K license ---------- */
+const lic = $('#lic-card');
+if (lic) {
+  const st = $$('.lc-step', lic); const n = $('#lc-n'); const status = $('#lc-status'); const stamp = $('#lc-stamp');
+  const docsAt = [3, 7, 16, 18, 20]; let i = 0, hold = 0;
+  const L = EN ? ['in progress', 'ready to file'] : ['подготовка', 'готово к подаче'];
+  const tick = () => {
+    st.forEach((s, k) => { s.classList.toggle('done', k < i); s.classList.toggle('now', k === i); });
+    n.textContent = i === 0 ? 0 : docsAt[Math.min(i, 5) - 1];
+    const fin = i >= st.length; stamp.classList.toggle('on', fin); lic.classList.toggle('fin', fin); status.textContent = fin ? L[1] : L[0];
+    if (fin) { hold++; if (hold > 2) { hold = 0; i = 0; } } else i++;
+  };
+  tick(); if (!reduce) setInterval(tick, 1500); else { i = 5; tick(); }
+}
+const calc = $('#calc');
+if (calc) {
+  const cap = $('#c-cap'), rate = $('#c-rate'), mon = $('#c-mon');
+  const fmt = (v) => {
+    if (EN) return v >= 1e9 ? 'KZT ' + (v / 1e9).toFixed(v % 1e9 ? 1 : 0) + ' bn' : 'KZT ' + Math.round(v / 1e6) + ' m';
+    return v >= 1e9 ? (v / 1e9).toFixed(v % 1e9 ? 1 : 0).replace('.', ',') + ' млрд ₸' : Math.round(v / 1e6) + ' млн ₸';
+  };
+  const months = (m) => EN ? m + (m === 1 ? ' month' : ' months') : m + ' ' + (m % 10 === 1 && m % 100 !== 11 ? 'месяц' : (m % 10 >= 2 && m % 10 <= 4 && (m % 100 < 10 || m % 100 >= 20)) ? 'месяца' : 'месяцев');
+  const upd = () => {
+    const C = +cap.value * 1e9, r = +rate.value / 100, m = +mon.value; const perM = C * r / 12;
+    $('#c-cap-v').textContent = fmt(C); $('#c-rate-v').textContent = rate.value + '%'; $('#c-mon-v').textContent = months(m);
+    $('#c-total').textContent = fmt(perM * m); $('#c-month').textContent = fmt(perM);
+  };
+  [cap, rate, mon].forEach((x) => x.addEventListener('input', upd)); upd();
+}
+const stops = $('#stops');
+if (stops) {
+  const bs = $$('.stop', stops); const p = $('#s-panel');
+  const pick = (b) => { bs.forEach((x) => x.setAttribute('aria-selected', x === b)); $('#s-r').textContent = b.dataset.r; $('#s-f').textContent = b.dataset.f; p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap'); };
+  bs.forEach((b) => b.addEventListener('click', () => pick(b))); pick(bs[0]);
+}
 }

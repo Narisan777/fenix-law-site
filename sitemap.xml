@@ -54,4 +54,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://fenixlaw.org/en/government"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fenixlaw.org/government"/>
   </url>
+  <url>
+    <loc>https://fenixlaw.org/licenziya-po1k</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fenixlaw.org/licenziya-po1k"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenixlaw.org/en/payment-institution-license"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenixlaw.org/licenziya-po1k"/>
+  </url>
+  <url>
+    <loc>https://fenixlaw.org/en/payment-institution-license</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fenixlaw.org/licenziya-po1k"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fenixlaw.org/en/payment-institution-license"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fenixlaw.org/licenziya-po1k"/>
+  </url>
 </urlset>

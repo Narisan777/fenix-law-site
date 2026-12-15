@@ -5,7 +5,7 @@
    LAYOUT: 1240px column, full-width bands, every section one idea */
 :root{color-scheme:dark;--bg:#070B14;--bg2:#0A0F1C;--ink:#E9EDF5;--mute:#A9B2C4;--dim:#8D97AB;--faint:#6F7A90;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--acc:#8FB0FF;--acc2:#C9D8FF;--amber:#FFC97A;--coral:#FF9D7A;--mint:#9FD8C4}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
-body.inv{--acc:#FFC97A;--acc2:#FFE0B0}body.gov{--acc:#9FD8C4;--acc2:#CDEDE2}
+body.inv{--acc:#FFC97A;--acc2:#FFE0B0}body.gov{--acc:#9FD8C4;--acc2:#CDEDE2}body.lic{--acc:#C3B1FF;--acc2:#E2D9FF}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 'Onest',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -155,3 +155,4 @@ h1{font-size:clamp(32px,8.6vw,40px)}
 .lang b{background:rgba(255,255,255,.1);color:#fff}
 .lang a{color:var(--dim)}.lang a:hover{color:#fff}
 @media(max-width:980px){.lang{margin-left:auto}.burger{margin-left:8px}}
+@media (max-width:420px){.nav .brand small{display:none}}
